@@ -1,0 +1,56 @@
+{
+	"name": "SM_Attack",
+	"plugin-id": "Sprite",
+	"sid": 804675022891059,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 512,
+						"height": 512,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 5690352,
+						"collisionPoly": {
+							"points": [
+								0.294921875,
+								0.171875,
+								0.82421875,
+								0.650390625,
+								0.955078125,
+								0.853515625,
+								0.958984375,
+								0.9140625,
+								0.880859375,
+								0.9453125,
+								0.677734375,
+								0.83203125,
+								0.041015625,
+								0.0625
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 153147647042248,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

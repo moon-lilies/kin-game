@@ -1,0 +1,66 @@
+{
+	"name": "wbox",
+	"plugin-id": "Sprite",
+	"sid": 401795049553009,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 2754,
+						"height": 710,
+						"originX": -0.020334059549745823,
+						"originY": 1.6165125663578133,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 9053144,
+						"collisionPoly": {
+							"points": [
+								0.002541757443718228,
+								0,
+								0.002541757443718228,
+								0,
+								0.002541757443718228,
+								0.23101138122196324,
+								0.002541757443718228,
+								1,
+								0.002541757443718228,
+								1,
+								0.002541757443718228,
+								1,
+								0.002541757443718228,
+								1,
+								0.002541757443718228,
+								1,
+								0.0007262164124909223,
+								1,
+								0.0007262164124909223,
+								1,
+								0.0007262164124909223,
+								0.23101138122196324,
+								0.0007262164124909223,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 981002793144137,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

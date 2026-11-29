@@ -1,0 +1,64 @@
+{
+	"name": "cbox3",
+	"plugin-id": "Sprite",
+	"sid": 267732511966989,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 2176,
+						"height": 450,
+						"originX": 0.05284926470588235,
+						"originY": 1.64,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 429453,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								0,
+								0,
+								0,
+								0.013333333333333334,
+								0,
+								0.9977777777777778,
+								0,
+								0.9977777777777778,
+								0,
+								0.9977777777777778,
+								0,
+								0.9977777777777778,
+								0,
+								0.9977777777777778,
+								0,
+								0.9977777777777778,
+								0,
+								0.9977777777777778,
+								0,
+								0.5155555555555555
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 528528756165715,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

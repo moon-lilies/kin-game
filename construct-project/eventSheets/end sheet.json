@@ -1,0 +1,392 @@
+{
+	"name": "end sheet",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 956646066603843,
+					"parameters": {
+						"key": 32
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "signal",
+					"objectClass": "System",
+					"sid": 971740206414121,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				}
+			],
+			"sid": 729358388906481
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 134124460076635
+				}
+			],
+			"actions": [
+				{
+					"id": "set-opacity",
+					"objectClass": "fade7",
+					"sid": 416854401568637,
+					"parameters": {
+						"opacity": "100"
+					}
+				},
+				{
+					"id": "tween-one-property",
+					"objectClass": "fade7",
+					"sid": 455646023837422,
+					"behaviorType": "Tween",
+					"parameters": {
+						"tags": "\"fadein\"",
+						"property": "offsetOpacity",
+						"end-value": "0",
+						"time": "2",
+						"ease": "default",
+						"destroy-on-complete": "no",
+						"loop": "no",
+						"ping-pong": "no",
+						"repeat-count": "1"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 527277741082916,
+					"parameters": {
+						"seconds": "3"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box19",
+					"sid": 837172172541626,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text24",
+					"sid": 553512827680678,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text24",
+					"sid": 186008613189441,
+					"parameters": {
+						"text": "\"Kin: Hah… so… so tired. What’s… what’s wrong with me? I thought… I should be stronger…\"",
+						"duration": "7"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 645286185284241,
+					"parameters": {
+						"seconds": "7"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 474772658847121,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text24",
+					"sid": 238894045150717,
+					"parameters": {
+						"text": "\"Kin: *Her vision wavers as the shapes of the universe seem to fall away.*\"",
+						"duration": "5"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 681890633694877,
+					"parameters": {
+						"seconds": "5"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 702394764637878,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text24",
+					"sid": 690221425285855,
+					"parameters": {
+						"text": "\"*The corpse of the Beast seems to loom in front of her larger and larger by the second.*\"",
+						"duration": "6"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 830906454955579,
+					"parameters": {
+						"seconds": "6"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 331191287543760,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text24",
+					"sid": 183822033884405,
+					"parameters": {
+						"text": "\"Kin: Hnnghh… hah… no… no, no… not me, noo…\"",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 100797139576688,
+					"parameters": {
+						"seconds": "4"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 134421129278162,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box19",
+					"sid": 748572348910356,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text24",
+					"sid": 801751028631322,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Kin8",
+					"sid": 195209568446410,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "km1",
+					"sid": 627761630329179,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 364280450806157,
+					"parameters": {
+						"seconds": "1"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "km1",
+					"sid": 364653611156088,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "km2",
+					"sid": 579491994562653,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 476734823558889,
+					"parameters": {
+						"seconds": "2"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "km2",
+					"sid": 189745702038555,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "km1",
+					"sid": 251322858618954,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 176300184814010,
+					"parameters": {
+						"seconds": "1"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "km1",
+					"sid": 753546226361597,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "km3",
+					"sid": 789185411971487,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 653140009991940,
+					"parameters": {
+						"seconds": "1"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Sprite3",
+					"sid": 896646789046052,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text25",
+					"sid": 902270870926002,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text25",
+					"sid": 932454802059073,
+					"parameters": {
+						"text": "\"Kin: …so… SO. HUNGRY. FEED. FEED ON THE GODS.\"",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 123915290064378,
+					"parameters": {
+						"seconds": "4"
+					}
+				},
+				{
+					"id": "signal",
+					"objectClass": "System",
+					"sid": 878021315587556,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "fade7",
+					"sid": 279097169922629,
+					"parameters": {
+						"opacity": "0"
+					}
+				},
+				{
+					"id": "tween-one-property",
+					"objectClass": "fade7",
+					"sid": 933068701525290,
+					"behaviorType": "Tween",
+					"parameters": {
+						"tags": "\"fadeout\"",
+						"property": "offsetOpacity",
+						"end-value": "100",
+						"time": "2",
+						"ease": "default",
+						"destroy-on-complete": "no",
+						"loop": "no",
+						"ping-pong": "no",
+						"repeat-count": "1"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 702697633002300,
+					"parameters": {
+						"seconds": "2"
+					}
+				},
+				{
+					"id": "go-to-layout-by-name",
+					"objectClass": "System",
+					"sid": 162133660429177,
+					"parameters": {
+						"layout": "\"Tutorial\""
+					}
+				}
+			],
+			"sid": 221973558548806
+		},
+		{
+			"eventType": "block",
+			"conditions": [],
+			"actions": [],
+			"sid": 781674439748981
+		}
+	],
+	"sid": 720770262412486
+}

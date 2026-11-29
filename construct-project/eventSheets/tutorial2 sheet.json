@@ -1,0 +1,282 @@
+{
+	"name": "tutorial2 sheet",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 305153698262479,
+					"parameters": {
+						"key": 32
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "signal",
+					"objectClass": "System",
+					"sid": 198505729521646,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				}
+			],
+			"sid": 294462043413294
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 474954368986751
+				}
+			],
+			"actions": [
+				{
+					"id": "set-opacity",
+					"objectClass": "fade3",
+					"sid": 288884280957201,
+					"parameters": {
+						"opacity": "100"
+					}
+				},
+				{
+					"id": "tween-one-property",
+					"objectClass": "fade3",
+					"sid": 512097156219788,
+					"behaviorType": "Tween",
+					"parameters": {
+						"tags": "\"fadein\"",
+						"property": "offsetOpacity",
+						"end-value": "0",
+						"time": "2",
+						"ease": "default",
+						"destroy-on-complete": "no",
+						"loop": "no",
+						"ping-pong": "no",
+						"repeat-count": "1"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Soundtrack1",
+					"sid": 302428723942312,
+					"parameters": {
+						"audio-file": "Welcome to the Woods",
+						"loop": "looping",
+						"volume": "-12",
+						"stereo-pan": "0",
+						"tag-optional": "\"ww\""
+					}
+				}
+			],
+			"sid": 908574422420976
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-tweens-finished",
+					"objectClass": "fade3",
+					"sid": 821442805271688,
+					"behaviorType": "Tween",
+					"parameters": {
+						"tags": "\"fadein\""
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-visible",
+					"objectClass": "box8",
+					"sid": 197161116184276,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text12",
+					"sid": 376160275090043,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text12",
+					"sid": 465585144875482,
+					"parameters": {
+						"text": "\"???: *huff* Just barely survived, again. I’m getting really sick of this.\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 396810724645343,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text12",
+					"sid": 892069819270988,
+					"parameters": {
+						"text": "\"???: Maybe dying would be simpler.\"",
+						"duration": "1.5"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 124184970463944,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Kin4",
+					"sid": 958341111893664,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "death1",
+					"sid": 300467456766785,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text12",
+					"sid": 610490115050817,
+					"parameters": {
+						"text": "\"???: Ngh… don’t… feel good… can’t see… *passes out*\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 346478466831840,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box8",
+					"sid": 353983577573468,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text12",
+					"sid": 987511216290529,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Kin5",
+					"sid": 719956986285592,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "death1",
+					"sid": 115024053901321,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 327972980921040,
+					"parameters": {
+						"seconds": "2"
+					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "fade3",
+					"sid": 216786581193115,
+					"parameters": {
+						"opacity": "0"
+					}
+				},
+				{
+					"id": "tween-one-property",
+					"objectClass": "fade3",
+					"sid": 754618949751546,
+					"behaviorType": "Tween",
+					"parameters": {
+						"tags": "\"fadeout\"",
+						"property": "offsetOpacity",
+						"end-value": "100",
+						"time": "2",
+						"ease": "default",
+						"destroy-on-complete": "no",
+						"loop": "no",
+						"ping-pong": "no",
+						"repeat-count": "1"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 373047771647548,
+					"parameters": {
+						"seconds": "2"
+					}
+				},
+				{
+					"id": "go-to-layout-by-name",
+					"objectClass": "System",
+					"sid": 105898924408548,
+					"parameters": {
+						"layout": "\"Hut\""
+					}
+				}
+			],
+			"sid": 406933903563912
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-end-of-layout",
+					"objectClass": "System",
+					"sid": 459483137736753
+				}
+			],
+			"actions": [
+				{
+					"id": "stop",
+					"objectClass": "Soundtrack1",
+					"sid": 401896176828617,
+					"parameters": {
+						"tag": "\"ww\""
+					}
+				}
+			],
+			"sid": 207916062173600
+		}
+	],
+	"sid": 740930795643837
+}

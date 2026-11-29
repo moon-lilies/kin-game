@@ -1,0 +1,50 @@
+{
+	"name": "Woods5",
+	"plugin-id": "Sprite",
+	"sid": 181551815219027,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1857,
+						"height": 468,
+						"originX": 0.5002692514808832,
+						"originY": 1.1559829059829059,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 6173897,
+						"collisionPoly": {
+							"points": [
+								0,
+								0.002136752136752137,
+								1,
+								0.002136752136752137,
+								1,
+								1,
+								0,
+								1
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 573849867762795,
+				"name": "Default",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,214 @@
+{
+	"name": "DialogueBoxes",
+	"plugin-id": "Sprite",
+	"sid": 160451666484589,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 2162,
+						"height": 534,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 1,
+						"imageSpriteId": 5331773,
+						"collisionPoly": {
+							"points": [
+								0.4782608695652174,
+								0,
+								0.8330249768732655,
+								0,
+								0.8852913968547641,
+								0,
+								0.9722479185938946,
+								0,
+								0.9565217391304348,
+								1,
+								0.9079555966697502,
+								1,
+								0.7756706753006476,
+								1,
+								0.04301572617946346,
+								1,
+								0.027752081406105456,
+								0.10112359550561797,
+								0.1345975948196115,
+								0,
+								0.19796484736355227,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 827475070593529,
+				"name": "Kin",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			},
+			{
+				"frames": [
+					{
+						"width": 695,
+						"height": 431,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 9386564,
+						"collisionPoly": {
+							"points": [
+								0.47738504848295277,
+								0,
+								0.834701415555807,
+								0,
+								0.8873438529472445,
+								0,
+								0.9749259611737067,
+								0,
+								0.9590866437284955,
+								1,
+								0.9101711045594607,
+								1,
+								0.7769344931085659,
+								1,
+								0.0390086450728409,
+								1,
+								0.023635189905429958,
+								0,
+								0.13124937607730655,
+								0,
+								0.19507250813595192,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 627478098210825,
+				"name": "Small",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			},
+			{
+				"frames": [
+					{
+						"width": 1837,
+						"height": 559,
+						"originX": 0.412084921066957,
+						"originY": 0.38372093023255816,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 3960526,
+						"collisionPoly": {
+							"points": [
+								0.38654706397481725,
+								0,
+								0.8033031573720778,
+								0,
+								0.8647026861255204,
+								0,
+								0.9668541144940798,
+								0,
+								0.9483799200018935,
+								0.998211091234347,
+								0.89132726054073,
+								0.998211091234347,
+								0.7359266833417516,
+								0.998211091234347,
+								0,
+								0.998211091234347,
+								0,
+								0,
+								0,
+								0,
+								0.05727171508467382,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 865784685096036,
+				"name": "Monster",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			},
+			{
+				"frames": [
+					{
+						"width": 2162,
+						"height": 534,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 7917344,
+						"collisionPoly": {
+							"points": [
+								0.4782608695652174,
+								0,
+								0.8330249768732655,
+								0,
+								0.8852913968547641,
+								0,
+								0.9722479185938946,
+								0,
+								0.9565217391304348,
+								1,
+								0.9079555966697502,
+								1,
+								0.7756706753006476,
+								1,
+								0.04301572617946346,
+								1,
+								0.027752081406105456,
+								0.10112359550561797,
+								0.1345975948196115,
+								0,
+								0.19796484736355227,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 891098539463612,
+				"name": "Hidden",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,56 @@
+{
+	"name": "km1",
+	"plugin-id": "Sprite",
+	"sid": 909800093326557,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1160,
+						"height": 1244,
+						"originX": 0.20948275862068966,
+						"originY": 0.42684887459807075,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 8300257,
+						"collisionPoly": {
+							"points": [
+								0.7051724137931035,
+								0.03135048231511254,
+								0.8258620689655173,
+								0.1270096463022508,
+								0.7008620689655173,
+								0.9557877813504824,
+								0.4362068965517241,
+								0.9943729903536977,
+								0.006896551724137931,
+								0.614951768488746,
+								0.3758620689655172,
+								0.19131832797427653,
+								0.5275862068965518,
+								0.05627009646302251
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 420451285612844,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

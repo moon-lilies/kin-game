@@ -1,0 +1,30 @@
+{
+	"name": "Event sheet 1",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 940142975617348,
+					"parameters": {
+						"key": 37
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-mirrored",
+					"objectClass": "Kin",
+					"sid": 983639625578715,
+					"parameters": {
+						"state": "mirrored"
+					}
+				}
+			],
+			"sid": 587307971629544
+		}
+	],
+	"sid": 418052788713579
+}

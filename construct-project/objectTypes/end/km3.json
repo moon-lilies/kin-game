@@ -1,0 +1,60 @@
+{
+	"name": "km3",
+	"plugin-id": "Sprite",
+	"sid": 777689421345278,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1095,
+						"height": 1285,
+						"originX": -0.19573308775565015,
+						"originY": 0.29563933986314245,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 7715576,
+						"collisionPoly": {
+							"points": [
+								0.7380760523387441,
+								0,
+								1,
+								0,
+								1,
+								0,
+								1,
+								0.49947672078357697,
+								0.9204174820613175,
+								0.9776734200992889,
+								0.6275660949311235,
+								1,
+								0.29235255746134065,
+								1,
+								0,
+								0.8028176573192004,
+								0,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 786681441228307,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,60 @@
+{
+	"name": "oldlady",
+	"plugin-id": "Sprite",
+	"sid": 585873787757930,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1121,
+						"height": 1235,
+						"originX": 0.5170349907918969,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 3439518,
+						"collisionPoly": {
+							"points": [
+								0.7532228360957641,
+								0.0064672594987873885,
+								0.9465930018416207,
+								0.2497978981406629,
+								0.994475138121547,
+								0.48423605497170574,
+								0.9788213627992634,
+								0.7857720291026677,
+								0.8388581952117864,
+								0.9991915925626516,
+								0.3278084714548803,
+								0.9668552950687146,
+								0.016574585635359115,
+								0.8811641067097817,
+								0.0009208103130755065,
+								0.2231204527081649,
+								0.5395948434622467,
+								0.018593371059013743
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 686757931228676,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

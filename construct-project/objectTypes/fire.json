@@ -1,0 +1,21 @@
+{
+	"name": "fire",
+	"plugin-id": "Particles",
+	"sid": 890585931159060,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"image": {
+		"width": 804,
+		"height": 980,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"imageSpriteId": 5409686,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

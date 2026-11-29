@@ -1,0 +1,4990 @@
+{
+	"name": "Wendigo1 sheet",
+	"events": [
+		{
+			"eventType": "variable",
+			"name": "Kin_stars",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 545718543980357
+		},
+		{
+			"eventType": "variable",
+			"name": "restore",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 488983470190023
+		},
+		{
+			"eventType": "variable",
+			"name": "combat_triggered3",
+			"type": "boolean",
+			"initialValue": "false",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 710024889429530
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "KinMovement4",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 718001474501503,
+							"parameters": {
+								"key": 37
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 735290289528981,
+							"parameters": {
+								"variable": "IsDialoguePlaying"
+							},
+							"isInverted": true
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 103669393792493,
+							"parameters": {
+								"variable": "combat_triggered3"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-mirrored",
+							"objectClass": "Kin",
+							"sid": 425206037093807,
+							"parameters": {
+								"state": "mirrored"
+							}
+						},
+						{
+							"id": "simulate-control",
+							"objectClass": "Kin",
+							"sid": 759650150968680,
+							"behaviorType": "Platform",
+							"parameters": {
+								"control": "left"
+							}
+						}
+					],
+					"sid": 690925099138983
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 203551921300128,
+							"parameters": {
+								"key": 39
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 431676071599127,
+							"parameters": {
+								"variable": "IsDialoguePlaying"
+							},
+							"isInverted": true
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 141395224174543,
+							"parameters": {
+								"variable": "combat_triggered3"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-mirrored",
+							"objectClass": "Kin",
+							"sid": 872637782332327,
+							"parameters": {
+								"state": "not-mirrored"
+							}
+						},
+						{
+							"id": "simulate-control",
+							"objectClass": "Kin",
+							"sid": 644611457098573,
+							"behaviorType": "Platform",
+							"parameters": {
+								"control": "right"
+							}
+						}
+					],
+					"sid": 567338183820034
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 100621232624533,
+							"parameters": {
+								"key": 38
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "simulate-control",
+							"objectClass": "Kin",
+							"sid": 590835766364986,
+							"behaviorType": "Platform",
+							"parameters": {
+								"control": "jump"
+							}
+						}
+					],
+					"sid": 695882850793923
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "is-moving",
+							"objectClass": "Kin",
+							"sid": 647640394004283,
+							"behaviorType": "Platform"
+						},
+						{
+							"id": "is-animation-playing",
+							"objectClass": "Kin",
+							"sid": 168102327762396,
+							"parameters": {
+								"animation": "\"jump\""
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "Kin",
+							"sid": 780813384145031,
+							"parameters": {
+								"animation": "\"walk\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 295282875463813
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "is-moving",
+							"objectClass": "Kin",
+							"sid": 435774409759273,
+							"behaviorType": "Platform",
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "Kin",
+							"sid": 710159144766449,
+							"parameters": {
+								"animation": "\"idle\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 447051101133903
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "is-jumping",
+							"objectClass": "Kin",
+							"sid": 854228647144331,
+							"behaviorType": "Platform"
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "Kin",
+							"sid": 385309868094978,
+							"parameters": {
+								"animation": "\"jump\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 310187764133917
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 200717916067586,
+							"parameters": {
+								"variable": "IsDialoguePlaying"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-ignoring-input",
+							"objectClass": "Kin",
+							"sid": 645512425233771,
+							"behaviorType": "Platform",
+							"parameters": {
+								"input": "start-ignoring"
+							}
+						}
+					],
+					"sid": 189617975805617
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 859900737334426,
+							"parameters": {
+								"variable": "IsDialoguePlaying"
+							},
+							"isInverted": true
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 644931028865808,
+							"parameters": {
+								"variable": "combat_triggered3"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-ignoring-input",
+							"objectClass": "Kin",
+							"sid": 132151271548875,
+							"behaviorType": "Platform",
+							"parameters": {
+								"input": "stop-ignoring"
+							}
+						},
+						{
+							"id": "set-layer-visible",
+							"objectClass": "System",
+							"sid": 400761657552915,
+							"parameters": {
+								"layer": "\"combat\"",
+								"visibility": "invisible"
+							}
+						}
+					],
+					"sid": 713508595079325
+				}
+			],
+			"sid": 820671171329753
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 581500670277109,
+					"parameters": {
+						"key": 32
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "signal",
+					"objectClass": "System",
+					"sid": 845949395932234,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				}
+			],
+			"sid": 499944124830178
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 621139510660204
+				}
+			],
+			"actions": [
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 218861956080504,
+					"parameters": {
+						"variable": "IsDialoguePlaying",
+						"value": "true"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Soundtrack1",
+					"sid": 422928724776485,
+					"parameters": {
+						"audio-file": "It's a Fight Scene - 4_29_24, 5.49 PM",
+						"loop": "looping",
+						"volume": "-12",
+						"stereo-pan": "0",
+						"tag-optional": "\"A\""
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 927615367759724,
+					"parameters": {
+						"variable": "restart",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 217688175409366,
+					"parameters": {
+						"variable": "restore",
+						"value": "star_count"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "Kin_Health",
+					"sid": 816024570343938,
+					"parameters": {
+						"text": "Kin_health_transfer"
+					}
+				},
+				{
+					"id": "set-ignoring-input",
+					"objectClass": "Kin",
+					"sid": 259994751299764,
+					"behaviorType": "Platform",
+					"parameters": {
+						"input": "start-ignoring"
+					}
+				},
+				{
+					"id": "set-layer-visible",
+					"objectClass": "System",
+					"sid": 711047515703857,
+					"parameters": {
+						"layer": "\"combat dialouge\"",
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "Kin",
+					"sid": 926234255776250,
+					"behaviorType": "ScrollTo",
+					"parameters": {
+						"state": "disabled"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "startext",
+					"sid": 995677382382752,
+					"parameters": {
+						"text": "star_count"
+					}
+				}
+			],
+			"sid": 804274446501558
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "Wendigo Combat",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "Startup5",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "on-start-of-layout",
+									"objectClass": "System",
+									"sid": 679884618154003
+								}
+							],
+							"actions": [
+								{
+									"id": "set-instvar-value",
+									"objectClass": "SM_Healthbar",
+									"sid": 799812575949470,
+									"parameters": {
+										"instance-variable": "Health",
+										"value": "100"
+									}
+								},
+								{
+									"id": "set-text",
+									"objectClass": "SM_Health",
+									"sid": 243274284324397,
+									"parameters": {
+										"text": "SM_Healthbar.Health"
+									}
+								},
+								{
+									"id": "set-instvar-value",
+									"objectClass": "Kin_Healthbar",
+									"sid": 397034552436255,
+									"parameters": {
+										"instance-variable": "Health",
+										"value": "Kin_health_transfer"
+									}
+								},
+								{
+									"id": "set-text",
+									"objectClass": "Kin_Health",
+									"sid": 477599001042924,
+									"parameters": {
+										"text": "Kin_Healthbar.health"
+									}
+								},
+								{
+									"id": "set-width",
+									"objectClass": "Kin_Healthbar",
+									"sid": 775927772328401,
+									"parameters": {
+										"width": "Kin_health_transfer*10.4"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Menu_Select",
+									"sid": 758097946374715,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "SM_Attack",
+									"sid": 263255066288755,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "SM_Buff",
+									"sid": 522199822481223,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "SM_Debuff",
+									"sid": 309892240802845,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "SM_Defend",
+									"sid": 906750345954751,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 725114646444374,
+									"parameters": {
+										"variable": "Turn_Count",
+										"value": "1"
+									}
+								}
+							],
+							"sid": 215598054386960
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "every-tick",
+									"objectClass": "System",
+									"sid": 557095945202731
+								}
+							],
+							"actions": [],
+							"sid": 637520761243494,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 490029367374338,
+											"parameters": {
+												"variable": "Kin_Damage",
+												"comparison": 5,
+												"value": "SM_Healthbar.Health"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-eventvar-value",
+											"objectClass": "System",
+											"sid": 653734531774826,
+											"parameters": {
+												"variable": "Kin_Damage",
+												"value": "SM_Healthbar.Health"
+											}
+										}
+									],
+									"sid": 643927626912678
+								}
+							]
+						}
+					],
+					"sid": 631553302342916
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "Turn Switch5",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 180038082392206,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-visible",
+									"objectClass": "Kin_Healthbar",
+									"sid": 905063933818886,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 922985934245377,
+									"parameters": {
+										"variable": "Kin_Block",
+										"value": "false"
+									}
+								}
+							],
+							"sid": 359053423535384,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "trigger-once-while-true",
+											"objectClass": "System",
+											"sid": 219832593421384
+										}
+									],
+									"actions": [
+										{
+											"id": "set-visible",
+											"objectClass": "Player_Cursor",
+											"sid": 655022872938557,
+											"parameters": {
+												"visibility": "visible"
+											}
+										}
+									],
+									"sid": 642777485019484
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 719611418909722,
+									"parameters": {
+										"variable": "SM_Turn"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-visible",
+									"objectClass": "SM_Healthbar",
+									"sid": 882268227546818,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Player_Cursor",
+									"sid": 490761288545350,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Menu_Select",
+									"sid": 616701206266163,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Kin_Attack",
+									"sid": 451024193599536,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Kin_Defend",
+									"sid": 471934620711915,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Kin_Item",
+									"sid": 817178783246216,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Kin_Ability",
+									"sid": 109294367349267,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "combattext2",
+									"sid": 278176720524092,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								}
+							],
+							"sid": 476501417237258,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "trigger-once-while-true",
+											"objectClass": "System",
+											"sid": 940191261862886
+										}
+									],
+									"actions": [
+										{
+											"id": "set-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 518608858438820,
+											"parameters": {
+												"variable": "SM_Block",
+												"value": "false"
+											}
+										}
+									],
+									"sid": 462475652513664
+								}
+							]
+						}
+					],
+					"sid": 180025294453662
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "Enemy Intent5",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 378730501056119,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 682721281154704,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "trigger-once-while-true",
+											"objectClass": "System",
+											"sid": 715276161639567
+										},
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 967450005461673,
+											"parameters": {
+												"variable": "Turn_Count",
+												"comparison": 0,
+												"value": "1"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-eventvar-value",
+											"objectClass": "System",
+											"sid": 910104750533180,
+											"parameters": {
+												"variable": "SM_Intent",
+												"value": "3"
+											}
+										}
+									],
+									"sid": 194667979871313
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "trigger-once-while-true",
+											"objectClass": "System",
+											"sid": 286254691919738
+										},
+										{
+											"id": "compare-two-values",
+											"objectClass": "System",
+											"sid": 675357213853931,
+											"parameters": {
+												"first-value": "Turn_Count%3",
+												"comparison": 4,
+												"second-value": "0"
+											}
+										},
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 572577426234854,
+											"parameters": {
+												"variable": "Turn_Count",
+												"comparison": 1,
+												"value": "1"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-eventvar-value",
+											"objectClass": "System",
+											"sid": 843651837638871,
+											"parameters": {
+												"variable": "SM_Intent",
+												"value": "1"
+											}
+										}
+									],
+									"sid": 525514551683018
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "trigger-once-while-true",
+											"objectClass": "System",
+											"sid": 742793280547145
+										},
+										{
+											"id": "compare-two-values",
+											"objectClass": "System",
+											"sid": 296817019099832,
+											"parameters": {
+												"first-value": "Turn_Count%3",
+												"comparison": 0,
+												"second-value": "0"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-eventvar-value",
+											"objectClass": "System",
+											"sid": 142376215629278,
+											"parameters": {
+												"variable": "SM_Intent",
+												"value": "2"
+											}
+										}
+									],
+									"sid": 608929045323157
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 161324546139622,
+											"parameters": {
+												"variable": "SM_Intent",
+												"comparison": 0,
+												"value": "1"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Attack",
+											"sid": 373021000000544,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Defend",
+											"sid": 144051607286725,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Buff",
+											"sid": 721590310775084,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Debuff",
+											"sid": 977941966216608,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										}
+									],
+									"sid": 785418145989570
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 647641861109901,
+											"parameters": {
+												"variable": "SM_Intent",
+												"comparison": 0,
+												"value": "2"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Attack",
+											"sid": 734301644463101,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Defend",
+											"sid": 813782840958621,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Buff",
+											"sid": 869162104307306,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Debuff",
+											"sid": 990442173403638,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										}
+									],
+									"sid": 198352754717117
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 657798208937296,
+											"parameters": {
+												"variable": "SM_Intent",
+												"comparison": 0,
+												"value": "3"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Attack",
+											"sid": 361915784378917,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Defend",
+											"sid": 112996418508725,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Buff",
+											"sid": 715099862505132,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Debuff",
+											"sid": 290823209348399,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										}
+									],
+									"sid": 141731649829035
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 693574296322981,
+											"parameters": {
+												"variable": "SM_Intent",
+												"comparison": 0,
+												"value": "4"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Attack",
+											"sid": 512912703093084,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Defend",
+											"sid": 928010514294319,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Buff",
+											"sid": 373183405398105,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "SM_Debuff",
+											"sid": 253484541906633,
+											"parameters": {
+												"visibility": "visible"
+											}
+										}
+									],
+									"sid": 250150266175997
+								}
+							]
+						}
+					],
+					"sid": 798655138911118
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "Menu Navigation5",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "on-key-pressed",
+									"objectClass": "Keyboard",
+									"sid": 987346136381008,
+									"parameters": {
+										"key": 37
+									}
+								},
+								{
+									"id": "compare-x",
+									"objectClass": "Player_Cursor",
+									"sid": 606247134418133,
+									"parameters": {
+										"comparison": 4,
+										"x-co-ordinate": "622"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "move-forward",
+									"objectClass": "Player_Cursor",
+									"sid": 678736257715277,
+									"parameters": {
+										"distance": "-250"
+									}
+								}
+							],
+							"sid": 597283803453941
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "on-key-pressed",
+									"objectClass": "Keyboard",
+									"sid": 558616063880457,
+									"parameters": {
+										"key": 39
+									}
+								},
+								{
+									"id": "compare-x",
+									"objectClass": "Player_Cursor",
+									"sid": 863826692512161,
+									"parameters": {
+										"comparison": 2,
+										"x-co-ordinate": "1372"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "move-forward",
+									"objectClass": "Player_Cursor",
+									"sid": 937480064453244,
+									"parameters": {
+										"distance": "250"
+									}
+								}
+							],
+							"sid": 166990821826056
+						}
+					],
+					"sid": 825130625042630
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "Kin Attack5",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 975284766136593,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								},
+								{
+									"id": "is-overlapping-another-object",
+									"objectClass": "Player_Cursor",
+									"sid": 715124590054212,
+									"parameters": {
+										"object": "Kin_Attack"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 267267201724450,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 928893651981604,
+											"parameters": {
+												"key": 13
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 577882003492641,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Player_Cursor",
+											"sid": 387496124103017,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Attack",
+											"sid": 886989748422758,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Defend",
+											"sid": 354222191894990,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Item",
+											"sid": 585420204078709,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Ability",
+											"sid": 254947276729371,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Menu_Select",
+											"sid": 246113866361654,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 143130778432801,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "combattext2",
+											"sid": 351810694348704,
+											"parameters": {
+												"text": "\"Attack\""
+											}
+										},
+										{
+											"id": "play",
+											"objectClass": "Soundtrack1",
+											"sid": 350361594244491,
+											"parameters": {
+												"audio-file": "unsheathingsmallknife-99372",
+												"loop": "not-looping",
+												"volume": "-12",
+												"stereo-pan": "0",
+												"tag-optional": "\"\""
+											}
+										}
+									],
+									"sid": 215545362166152
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 174446009818227,
+											"parameters": {
+												"key": 8
+											}
+										},
+										{
+											"id": "is-visible",
+											"objectClass": "Menu_Select",
+											"sid": 464707682059806
+										}
+									],
+									"actions": [
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 332867677774128,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 562464665735639,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Player_Cursor",
+											"sid": 605447763373249,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Attack",
+											"sid": 413494514644903,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Defend",
+											"sid": 268595070511777,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Item",
+											"sid": 301543112204253,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Ability",
+											"sid": 469887507135575,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Menu_Select",
+											"sid": 123805778295162,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										}
+									],
+									"sid": 323051395509023
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 844446121102074,
+											"parameters": {
+												"key": 13
+											}
+										},
+										{
+											"id": "is-visible",
+											"objectClass": "Menu_Select",
+											"sid": 606416178498380
+										},
+										{
+											"id": "compare-instance-variable",
+											"objectClass": "SM_Healthbar",
+											"sid": 672157806515123,
+											"parameters": {
+												"instance-variable": "Health",
+												"comparison": 4,
+												"value": "0"
+											}
+										},
+										{
+											"id": "compare-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 636858237198258,
+											"parameters": {
+												"variable": "SM_Block"
+											},
+											"isInverted": true
+										}
+									],
+									"actions": [
+										{
+											"id": "set-visible",
+											"objectClass": "Kin",
+											"sid": 370392951921279,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "attack1",
+											"sid": 216293414241246,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 426903352001495,
+											"parameters": {
+												"seconds": "0.2\n"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "attack1",
+											"sid": 714328544753839,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "attack2",
+											"sid": 362497606661453,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 417402755825763,
+											"parameters": {
+												"seconds": "0.8"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "attack2",
+											"sid": 968039551240452,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "attack1",
+											"sid": 799255450031312,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 668171044353021,
+											"parameters": {
+												"seconds": "0.4"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "attack1",
+											"sid": 110534634419432,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin",
+											"sid": 291695593037702,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-eventvar-value",
+											"objectClass": "System",
+											"sid": 778951328723538,
+											"parameters": {
+												"variable": "Kin_Damage",
+												"value": "floor(random(5, 13))"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 756892867107580,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 553006822794423,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-width",
+											"objectClass": "SM_Healthbar",
+											"sid": 729382292391962,
+											"parameters": {
+												"width": "SM_Healthbar.Width-(Kin_Damage*5)"
+											}
+										},
+										{
+											"id": "subtract-from-instvar",
+											"objectClass": "SM_Healthbar",
+											"sid": 280861344254383,
+											"parameters": {
+												"instance-variable": "Health",
+												"value": "Kin_Damage"
+											}
+										},
+										{
+											"id": "set-width",
+											"objectClass": "SM_Armor",
+											"sid": 952790826407814,
+											"parameters": {
+												"width": "SM_Armor.Width-(Kin_Damage*5)"
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "SM_Health",
+											"sid": 204412474872156,
+											"parameters": {
+												"text": "SM_Healthbar.Health"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 709923248563833,
+											"parameters": {
+												"variable": "Kin_Turn"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 627753142878347,
+											"parameters": {
+												"variable": "SM_Turn"
+											}
+										}
+									],
+									"sid": 790550338589515
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 571571624054138,
+											"parameters": {
+												"key": 13
+											}
+										},
+										{
+											"id": "is-visible",
+											"objectClass": "Menu_Select",
+											"sid": 606914024522511
+										},
+										{
+											"id": "compare-instance-variable",
+											"objectClass": "SM_Healthbar",
+											"sid": 649863497989334,
+											"parameters": {
+												"instance-variable": "Health",
+												"comparison": 4,
+												"value": "0"
+											}
+										},
+										{
+											"id": "compare-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 217125844988980,
+											"parameters": {
+												"variable": "SM_Block"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-visible",
+											"objectClass": "Kin",
+											"sid": 906806285611823,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "attack1",
+											"sid": 676007730244017,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 667072016056190,
+											"parameters": {
+												"seconds": "0.2"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "attack1",
+											"sid": 472963797790293,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "attack2",
+											"sid": 447057370537958,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 701823806093074,
+											"parameters": {
+												"seconds": "0.8"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "attack2",
+											"sid": 851797559512038,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "attack1",
+											"sid": 659244908158246,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 669663239320248,
+											"parameters": {
+												"seconds": "0.4"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "attack1",
+											"sid": 359822907714072,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin",
+											"sid": 169377421771173,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 850537413430609,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 252944231641933,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 293020849530964,
+											"parameters": {
+												"variable": "Kin_Turn"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 174464618716611,
+											"parameters": {
+												"variable": "SM_Turn"
+											}
+										}
+									],
+									"sid": 975866400628525
+								}
+							]
+						}
+					],
+					"sid": 386618297193915
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "Kin Defend4",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 576490557646202,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								},
+								{
+									"id": "is-overlapping-another-object",
+									"objectClass": "Player_Cursor",
+									"sid": 463115047359966,
+									"parameters": {
+										"object": "Kin_Defend"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 181374884550880,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 555556402111862,
+											"parameters": {
+												"key": 13
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 421870883625919,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Player_Cursor",
+											"sid": 900669963598673,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Attack",
+											"sid": 425983903374942,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Defend",
+											"sid": 179677805276221,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Item",
+											"sid": 751565315033604,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Ability",
+											"sid": 657695367917453,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Menu_Select",
+											"sid": 143499337771502,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 628805583028324,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "combattext2",
+											"sid": 190070884095689,
+											"parameters": {
+												"text": "\"Defend\""
+											}
+										}
+									],
+									"sid": 830548243088957
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 939778603513119,
+											"parameters": {
+												"key": 8
+											}
+										},
+										{
+											"id": "is-visible",
+											"objectClass": "Menu_Select",
+											"sid": 924797687092798
+										}
+									],
+									"actions": [
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 336295656522011,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 183042805421243,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Player_Cursor",
+											"sid": 773341277234841,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Attack",
+											"sid": 938924090835196,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Defend",
+											"sid": 422208376682658,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Item",
+											"sid": 827299420483844,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Ability",
+											"sid": 665151231203434,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Menu_Select",
+											"sid": 410199649377990,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										}
+									],
+									"sid": 292455589038695
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 349066182610584,
+											"parameters": {
+												"key": 13
+											}
+										},
+										{
+											"id": "is-visible",
+											"objectClass": "Menu_Select",
+											"sid": 676079946082732
+										},
+										{
+											"id": "compare-instance-variable",
+											"objectClass": "SM_Healthbar",
+											"sid": 792094252145220,
+											"parameters": {
+												"instance-variable": "Health",
+												"comparison": 4,
+												"value": "0"
+											}
+										},
+										{
+											"id": "compare-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 333492558825959,
+											"parameters": {
+												"variable": "SM_Debuff"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 647692792496684,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 232993427660959,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 464640283763624,
+											"parameters": {
+												"variable": "Kin_Block"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Healthbar",
+											"sid": 107720969976133,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 845307550544572,
+											"parameters": {
+												"variable": "Kin_Turn"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 800073784903984,
+											"parameters": {
+												"variable": "SM_Turn"
+											}
+										}
+									],
+									"sid": 830507786821521
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 176599926624783,
+											"parameters": {
+												"key": 13
+											}
+										},
+										{
+											"id": "is-visible",
+											"objectClass": "Menu_Select",
+											"sid": 269156880464659
+										},
+										{
+											"id": "compare-instance-variable",
+											"objectClass": "SM_Healthbar",
+											"sid": 154694160502512,
+											"parameters": {
+												"instance-variable": "Health",
+												"comparison": 4,
+												"value": "0"
+											}
+										},
+										{
+											"id": "compare-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 608355356989488,
+											"parameters": {
+												"variable": "SM_Debuff"
+											},
+											"isInverted": true
+										}
+									],
+									"actions": [
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 629198183762537,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 827322206919512,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 594486154071095,
+											"parameters": {
+												"variable": "Kin_Block"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Healthbar",
+											"sid": 477646750956865,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 518654299002460,
+											"parameters": {
+												"variable": "Kin_Turn"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 420431831802771,
+											"parameters": {
+												"variable": "SM_Turn"
+											}
+										}
+									],
+									"sid": 256653080155407
+								}
+							]
+						}
+					],
+					"sid": 436393830127553
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "Kin Item4",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 440691983109468,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								},
+								{
+									"id": "is-overlapping-another-object",
+									"objectClass": "Player_Cursor",
+									"sid": 104227545876083,
+									"parameters": {
+										"object": "Kin_Item"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 800314715209969,
+									"parameters": {
+										"variable": "star_count",
+										"comparison": 1,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 649369900263908,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 941606416394428,
+											"parameters": {
+												"key": 13
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 599960543265406,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Player_Cursor",
+											"sid": 400179264925344,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 778152169648604,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "combattext2",
+											"sid": 130402623200583,
+											"parameters": {
+												"text": "\"Heal (Cost: 1 star)\""
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Attack",
+											"sid": 577382106493140,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Defend",
+											"sid": 876853625049767,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Item",
+											"sid": 502527422868982,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Ability",
+											"sid": 709023864687771,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Menu_Select",
+											"sid": 322705616843165,
+											"parameters": {
+												"visibility": "visible"
+											}
+										}
+									],
+									"sid": 850794819368126
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 851055001661131,
+											"parameters": {
+												"key": 8
+											}
+										},
+										{
+											"id": "is-visible",
+											"objectClass": "Menu_Select",
+											"sid": 967596237670385
+										}
+									],
+									"actions": [
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 663464296698558,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Player_Cursor",
+											"sid": 706188704235548,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Attack",
+											"sid": 865144103041275,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Defend",
+											"sid": 574299129384397,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Item",
+											"sid": 881978964965371,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Ability",
+											"sid": 714937177619854,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Menu_Select",
+											"sid": 589204250116207,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 539723890979608,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										}
+									],
+									"sid": 703872413720875
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 531315650239977,
+											"parameters": {
+												"key": 13
+											}
+										},
+										{
+											"id": "is-visible",
+											"objectClass": "Menu_Select",
+											"sid": 293249390582751
+										},
+										{
+											"id": "compare-instance-variable",
+											"objectClass": "SM_Healthbar",
+											"sid": 579580258558934,
+											"parameters": {
+												"instance-variable": "Health",
+												"comparison": 4,
+												"value": "0"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-instvar-value",
+											"objectClass": "Kin_Healthbar",
+											"sid": 153542627988971,
+											"parameters": {
+												"instance-variable": "Health",
+												"value": "50"
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "Kin_Health",
+											"sid": 418458486748312,
+											"parameters": {
+												"text": "Kin_Healthbar.Health"
+											}
+										},
+										{
+											"id": "set-width",
+											"objectClass": "Kin_Healthbar",
+											"sid": 977000896894369,
+											"parameters": {
+												"width": "520"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 811744985745315,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "startext",
+											"sid": 826583574096307,
+											"parameters": {
+												"text": "star_count"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 222301459334897,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 601752336304356,
+											"parameters": {
+												"variable": "Kin_Turn"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 190342778827380,
+											"parameters": {
+												"variable": "SM_Turn"
+											}
+										},
+										{
+											"id": "subtract-from-eventvar",
+											"objectClass": "System",
+											"sid": 980204816117804,
+											"parameters": {
+												"variable": "star_count",
+												"value": "1"
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "startext",
+											"sid": 965819588475220,
+											"parameters": {
+												"text": "star_count"
+											}
+										}
+									],
+									"sid": 155623067405894
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 320581832283889,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								},
+								{
+									"id": "is-overlapping-another-object",
+									"objectClass": "Player_Cursor",
+									"sid": 903275229809864,
+									"parameters": {
+										"object": "Kin_Item"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 296370114421932,
+									"parameters": {
+										"variable": "star_count",
+										"comparison": 0,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 721280595623675,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 740512308950295,
+											"parameters": {
+												"key": 13
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 552907919755304,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-layer-visible",
+											"objectClass": "System",
+											"sid": 496467286825352,
+											"parameters": {
+												"layer": "\"combat dialouge\"",
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 369209894958413,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "combattext2",
+											"sid": 863624361810625,
+											"parameters": {
+												"text": "\"Heal (Cost: 1 star)\""
+											}
+										},
+										{
+											"id": "typewriter-text",
+											"objectClass": "kcdtext",
+											"sid": 328986077127319,
+											"parameters": {
+												"text": "\"Kin: I'm out of stars! (press space)\"",
+												"duration": "1"
+											}
+										},
+										{
+											"id": "wait-for-signal",
+											"objectClass": "System",
+											"sid": 649202911928340,
+											"parameters": {
+												"tag": "\"ShiftPressed\""
+											}
+										},
+										{
+											"id": "set-layer-visible",
+											"objectClass": "System",
+											"sid": 382121269294037,
+											"parameters": {
+												"layer": "\"combat dialouge\"",
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Player_Cursor",
+											"sid": 178724716609197,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Attack",
+											"sid": 539346203434338,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Defend",
+											"sid": 556191627437288,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Item",
+											"sid": 900197572229369,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Ability",
+											"sid": 789988669150931,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Menu_Select",
+											"sid": 623524672116400,
+											"parameters": {
+												"visibility": "visible"
+											}
+										}
+									],
+									"sid": 822957253267574
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 191664085467373,
+											"parameters": {
+												"key": 8
+											}
+										},
+										{
+											"id": "is-visible",
+											"objectClass": "Menu_Select",
+											"sid": 238467536016620
+										}
+									],
+									"actions": [
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 574352997090784,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 609922712275876,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Player_Cursor",
+											"sid": 734347639714612,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Attack",
+											"sid": 274870642595481,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Defend",
+											"sid": 324341484600982,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Item",
+											"sid": 445635821131220,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Ability",
+											"sid": 865932056622013,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Menu_Select",
+											"sid": 982059739899915,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										}
+									],
+									"sid": 858490521702526
+								}
+							]
+						}
+					],
+					"sid": 983199601624017
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "Kin Abilities4",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 851078385716238,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								},
+								{
+									"id": "is-overlapping-another-object",
+									"objectClass": "Player_Cursor",
+									"sid": 891941712541354,
+									"parameters": {
+										"object": "Kin_Ability"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 647415762614515,
+									"parameters": {
+										"variable": "star_count",
+										"comparison": 1,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 372357355178703,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 659440614742924,
+											"parameters": {
+												"key": 13
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 503286376011123,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 899686933292961,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "combattext2",
+											"sid": 746878941585240,
+											"parameters": {
+												"text": "\"Fire (Cost: 1 star)\""
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Player_Cursor",
+											"sid": 186720980271323,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Attack",
+											"sid": 987384341690221,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Defend",
+											"sid": 745221016639123,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Item",
+											"sid": 531373264602352,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Ability",
+											"sid": 271227069982682,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Menu_Select",
+											"sid": 324710788567392,
+											"parameters": {
+												"visibility": "visible"
+											}
+										}
+									],
+									"sid": 151161092021711
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 778929074192385,
+											"parameters": {
+												"key": 8
+											}
+										},
+										{
+											"id": "is-visible",
+											"objectClass": "Menu_Select",
+											"sid": 277909399977294
+										}
+									],
+									"actions": [
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 763076277902501,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 831309953694037,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Player_Cursor",
+											"sid": 544628310130619,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Attack",
+											"sid": 516706399035187,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Defend",
+											"sid": 185894393739192,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Item",
+											"sid": 916953552592357,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Ability",
+											"sid": 565744593452568,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Menu_Select",
+											"sid": 800826862231792,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										}
+									],
+									"sid": 628674475050830
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 684038544145119,
+											"parameters": {
+												"key": 13
+											}
+										},
+										{
+											"id": "is-visible",
+											"objectClass": "Menu_Select",
+											"sid": 217841881890383
+										},
+										{
+											"id": "compare-instance-variable",
+											"objectClass": "SM_Healthbar",
+											"sid": 130382553574313,
+											"parameters": {
+												"instance-variable": "Health",
+												"comparison": 4,
+												"value": "0"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-eventvar-value",
+											"objectClass": "System",
+											"sid": 186613409011771,
+											"parameters": {
+												"variable": "Kin_Damage",
+												"value": "25"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 708336566421880,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 884800176969577,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-width",
+											"objectClass": "SM_Healthbar",
+											"sid": 920526297246779,
+											"parameters": {
+												"width": "SM_Healthbar.Width-(Kin_Damage*5)"
+											}
+										},
+										{
+											"id": "subtract-from-instvar",
+											"objectClass": "SM_Healthbar",
+											"sid": 152681121530610,
+											"parameters": {
+												"instance-variable": "Health",
+												"value": "Kin_Damage"
+											}
+										},
+										{
+											"id": "set-width",
+											"objectClass": "SM_Armor",
+											"sid": 851791320011435,
+											"parameters": {
+												"width": "SM_Armor.Width-(Kin_Damage*5)"
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "SM_Health",
+											"sid": 385643385079495,
+											"parameters": {
+												"text": "SM_Healthbar.Health"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 489583093131442,
+											"parameters": {
+												"variable": "Kin_Turn"
+											}
+										},
+										{
+											"id": "toggle-boolean-eventvar",
+											"objectClass": "System",
+											"sid": 409846888175476,
+											"parameters": {
+												"variable": "SM_Turn"
+											}
+										},
+										{
+											"id": "subtract-from-eventvar",
+											"objectClass": "System",
+											"sid": 560397160022631,
+											"parameters": {
+												"variable": "star_count",
+												"value": "1"
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "startext",
+											"sid": 942612782907643,
+											"parameters": {
+												"text": "star_count"
+											}
+										},
+										{
+											"id": "spawn-another-object",
+											"objectClass": "wendigo",
+											"sid": 220325663275960,
+											"parameters": {
+												"object": "fire",
+												"layer": "\"sprites\"",
+												"image-point": "0",
+												"create-hierarchy": false
+											}
+										}
+									],
+									"sid": 881941968230550
+								}
+							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 229328752735352,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								},
+								{
+									"id": "is-overlapping-another-object",
+									"objectClass": "Player_Cursor",
+									"sid": 532525607317299,
+									"parameters": {
+										"object": "Kin_Ability"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 583674123662630,
+									"parameters": {
+										"variable": "star_count",
+										"comparison": 0,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 114656459755581,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 567811082797324,
+											"parameters": {
+												"key": 13
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 580119437479183,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 987572593984762,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-text",
+											"objectClass": "combattext2",
+											"sid": 856598044976159,
+											"parameters": {
+												"text": "\"Fire (Cost: 1 star)\""
+											}
+										},
+										{
+											"id": "set-layer-visible",
+											"objectClass": "System",
+											"sid": 324473936377176,
+											"parameters": {
+												"layer": "\"combat dialouge\"",
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "typewriter-text",
+											"objectClass": "kcdtext",
+											"sid": 391694117525933,
+											"parameters": {
+												"text": "\"Kin: I'm out of stars! (press space)\"",
+												"duration": "1"
+											}
+										},
+										{
+											"id": "wait-for-signal",
+											"objectClass": "System",
+											"sid": 859324221964449,
+											"parameters": {
+												"tag": "\"ShiftPressed\""
+											}
+										},
+										{
+											"id": "set-layer-visible",
+											"objectClass": "System",
+											"sid": 614593839950998,
+											"parameters": {
+												"layer": "\"combat dialouge\"",
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Player_Cursor",
+											"sid": 877608373262488,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Attack",
+											"sid": 537384535695584,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Defend",
+											"sid": 300109771053528,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Item",
+											"sid": 328132461253477,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Ability",
+											"sid": 293113865708223,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Menu_Select",
+											"sid": 242049809565628,
+											"parameters": {
+												"visibility": "visible"
+											}
+										}
+									],
+									"sid": 436518257590720
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "on-key-pressed",
+											"objectClass": "Keyboard",
+											"sid": 312101661325617,
+											"parameters": {
+												"key": 8
+											}
+										},
+										{
+											"id": "is-visible",
+											"objectClass": "Menu_Select",
+											"sid": 277993994671583
+										}
+									],
+									"actions": [
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 162406222924036,
+											"parameters": {
+												"seconds": "0.1"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "combattext2",
+											"sid": 490764801679972,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Player_Cursor",
+											"sid": 475124771279730,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Attack",
+											"sid": 819282859643610,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Defend",
+											"sid": 736654337619717,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Item",
+											"sid": 376795030862559,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Kin_Ability",
+											"sid": 360132795483116,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Menu_Select",
+											"sid": 172361873303788,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										}
+									],
+									"sid": 995486213580917
+								}
+							]
+						}
+					],
+					"sid": 960194873176308
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "Enemy Attack4",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 398168513258168,
+									"parameters": {
+										"variable": "SM_Turn"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 452639023676289,
+									"parameters": {
+										"variable": "SM_Intent",
+										"comparison": 0,
+										"value": "1"
+									}
+								},
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "Kin_Healthbar",
+									"sid": 810063643098797,
+									"parameters": {
+										"instance-variable": "Health",
+										"comparison": 4,
+										"value": "0"
+									}
+								},
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 752188902260549,
+									"parameters": {
+										"variable": "Kin_Block"
+									},
+									"isInverted": true
+								},
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 173556868812376,
+									"parameters": {
+										"variable": "SM_Buff"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "shake",
+									"objectClass": "center2",
+									"sid": 491889412376988,
+									"behaviorType": "ScrollTo",
+									"parameters": {
+										"magnitude": "70",
+										"duration": "0.5",
+										"mode": "constant-magnitude"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 289014202716602,
+									"parameters": {
+										"variable": "SM_Damage",
+										"value": "(floor(random(5, 12)))+5"
+									}
+								},
+								{
+									"id": "set-width",
+									"objectClass": "Kin_Healthbar",
+									"sid": 985613701741082,
+									"parameters": {
+										"width": "Kin_Healthbar.Width-(SM_Damage*10.4)"
+									}
+								},
+								{
+									"id": "subtract-from-instvar",
+									"objectClass": "Kin_Healthbar",
+									"sid": 835525005302337,
+									"parameters": {
+										"instance-variable": "Health",
+										"value": "SM_Damage"
+									}
+								},
+								{
+									"id": "set-width",
+									"objectClass": "Kin_Armor",
+									"sid": 874235348365641,
+									"parameters": {
+										"width": "Kin_Armor.Width-(SM_Damage*10.4)"
+									}
+								},
+								{
+									"id": "set-text",
+									"objectClass": "Kin_Health",
+									"sid": 995859566832751,
+									"parameters": {
+										"text": "Kin_Healthbar.Health"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 768742343546359,
+									"parameters": {
+										"variable": "Turn_Count",
+										"value": "Turn_Count+1"
+									}
+								},
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 607688498897024,
+									"parameters": {
+										"variable": "SM_Turn"
+									}
+								},
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 826830529219120,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								}
+							],
+							"sid": 652164601932874
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 389127785457082,
+									"parameters": {
+										"variable": "SM_Turn"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 792299076977752,
+									"parameters": {
+										"variable": "SM_Intent",
+										"comparison": 0,
+										"value": "1"
+									}
+								},
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "Kin_Healthbar",
+									"sid": 645740444783307,
+									"parameters": {
+										"instance-variable": "Health",
+										"comparison": 4,
+										"value": "0"
+									}
+								},
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 695923283068702,
+									"parameters": {
+										"variable": "Kin_Block"
+									},
+									"isInverted": true
+								},
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 111312016659569,
+									"parameters": {
+										"variable": "SM_Buff"
+									},
+									"isInverted": true
+								}
+							],
+							"actions": [
+								{
+									"id": "shake",
+									"objectClass": "center2",
+									"sid": 516140451384702,
+									"behaviorType": "ScrollTo",
+									"parameters": {
+										"magnitude": "70",
+										"duration": "0.5",
+										"mode": "constant-magnitude"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 243181563157637,
+									"parameters": {
+										"variable": "SM_Damage",
+										"value": "floor(random(5, 12))"
+									}
+								},
+								{
+									"id": "set-width",
+									"objectClass": "Kin_Healthbar",
+									"sid": 778244050326931,
+									"parameters": {
+										"width": "Kin_Healthbar.Width-(SM_Damage*10.4)"
+									}
+								},
+								{
+									"id": "subtract-from-instvar",
+									"objectClass": "Kin_Healthbar",
+									"sid": 876504315147637,
+									"parameters": {
+										"instance-variable": "Health",
+										"value": "SM_Damage"
+									}
+								},
+								{
+									"id": "set-width",
+									"objectClass": "Kin_Armor",
+									"sid": 280791435131412,
+									"parameters": {
+										"width": "Kin_Armor.Width-(SM_Damage*10.4)"
+									}
+								},
+								{
+									"id": "set-text",
+									"objectClass": "Kin_Health",
+									"sid": 758880136026575,
+									"parameters": {
+										"text": "Kin_Healthbar.Health"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 366412918587934,
+									"parameters": {
+										"variable": "Turn_Count",
+										"value": "Turn_Count+1"
+									}
+								},
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 459057309199458,
+									"parameters": {
+										"variable": "SM_Turn"
+									}
+								},
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 376172359390607,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								}
+							],
+							"sid": 636860953174694
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 490986047874392,
+									"parameters": {
+										"variable": "SM_Turn"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 362561362169250,
+									"parameters": {
+										"variable": "SM_Intent",
+										"comparison": 0,
+										"value": "1"
+									}
+								},
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "Kin_Healthbar",
+									"sid": 699818692203675,
+									"parameters": {
+										"instance-variable": "Health",
+										"comparison": 4,
+										"value": "0"
+									}
+								},
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 962950948377775,
+									"parameters": {
+										"variable": "Kin_Block"
+									}
+								},
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 811744200216005,
+									"parameters": {
+										"variable": "SM_Buff"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "shake",
+									"objectClass": "center2",
+									"sid": 373424306835446,
+									"behaviorType": "ScrollTo",
+									"parameters": {
+										"magnitude": "70",
+										"duration": "0.5",
+										"mode": "constant-magnitude"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 563533820970734,
+									"parameters": {
+										"variable": "SM_Damage",
+										"value": "5"
+									}
+								},
+								{
+									"id": "set-width",
+									"objectClass": "Kin_Healthbar",
+									"sid": 116316065880983,
+									"parameters": {
+										"width": "Kin_Healthbar.Width-(SM_Damage*10.4)"
+									}
+								},
+								{
+									"id": "subtract-from-instvar",
+									"objectClass": "Kin_Healthbar",
+									"sid": 975166504119834,
+									"parameters": {
+										"instance-variable": "Health",
+										"value": "SM_Damage"
+									}
+								},
+								{
+									"id": "set-width",
+									"objectClass": "Kin_Armor",
+									"sid": 708153525234933,
+									"parameters": {
+										"width": "Kin_Armor.Width-(SM_Damage*10.4)"
+									}
+								},
+								{
+									"id": "set-text",
+									"objectClass": "Kin_Health",
+									"sid": 402335427502166,
+									"parameters": {
+										"text": "Kin_Healthbar.Health"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 457450530244622,
+									"parameters": {
+										"variable": "Turn_Count",
+										"value": "Turn_Count+1"
+									}
+								},
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 348779651109211,
+									"parameters": {
+										"variable": "SM_Turn"
+									}
+								},
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 717129238014114,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								}
+							],
+							"sid": 831595063504263
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 817863082441345,
+									"parameters": {
+										"variable": "SM_Turn"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 565663153102531,
+									"parameters": {
+										"variable": "SM_Intent",
+										"comparison": 0,
+										"value": "1"
+									}
+								},
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "Kin_Healthbar",
+									"sid": 796229341526593,
+									"parameters": {
+										"instance-variable": "Health",
+										"comparison": 4,
+										"value": "0"
+									}
+								},
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 686085481838204,
+									"parameters": {
+										"variable": "Kin_Block"
+									}
+								},
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 490655172924100,
+									"parameters": {
+										"variable": "SM_Buff"
+									},
+									"isInverted": true
+								}
+							],
+							"actions": [
+								{
+									"id": "shake",
+									"objectClass": "center2",
+									"sid": 789296312254292,
+									"behaviorType": "ScrollTo",
+									"parameters": {
+										"magnitude": "70",
+										"duration": "0.5",
+										"mode": "constant-magnitude"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 884698569995688,
+									"parameters": {
+										"variable": "Turn_Count",
+										"value": "Turn_Count+1"
+									}
+								},
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 480275720037997,
+									"parameters": {
+										"variable": "SM_Turn"
+									}
+								},
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 998979436877164,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								}
+							],
+							"sid": 670224732490338
+						}
+					],
+					"sid": 959500140892565
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "Enemy Defend4",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 324908653819058,
+									"parameters": {
+										"variable": "SM_Turn"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 969059075583462,
+									"parameters": {
+										"variable": "SM_Intent",
+										"comparison": 0,
+										"value": "2"
+									}
+								},
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "Kin_Healthbar",
+									"sid": 380449978418794,
+									"parameters": {
+										"instance-variable": "Health",
+										"comparison": 4,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 549133951073301,
+									"parameters": {
+										"variable": "SM_Block"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "SM_Healthbar",
+									"sid": 774859374172971,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 970229713212194,
+									"parameters": {
+										"variable": "Turn_Count",
+										"value": "Turn_Count+1"
+									}
+								},
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 224027448568993,
+									"parameters": {
+										"variable": "SM_Turn"
+									}
+								},
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 158028952094983,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								}
+							],
+							"sid": 293676667650936
+						}
+					],
+					"sid": 931298613353460
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "Enemy Buff4",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 386774613149276,
+									"parameters": {
+										"variable": "SM_Turn"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 478938566613741,
+									"parameters": {
+										"variable": "SM_Intent",
+										"comparison": 0,
+										"value": "3"
+									}
+								},
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "Kin_Healthbar",
+									"sid": 553412232065103,
+									"parameters": {
+										"instance-variable": "Health",
+										"comparison": 4,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 313279087753753,
+									"parameters": {
+										"variable": "SM_Buff"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 130756278150682,
+									"parameters": {
+										"variable": "Turn_Count",
+										"value": "Turn_Count+1"
+									}
+								},
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 572546233079260,
+									"parameters": {
+										"variable": "SM_Turn"
+									}
+								},
+								{
+									"id": "toggle-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 613774068539257,
+									"parameters": {
+										"variable": "Kin_Turn"
+									}
+								}
+							],
+							"sid": 428045363253339
+						}
+					],
+					"sid": 452090905312319
+				},
+				{
+					"eventType": "group",
+					"disabled": false,
+					"title": "Combat End4",
+					"description": "",
+					"isActiveOnStart": true,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "SM_Healthbar",
+									"sid": 243836821250346,
+									"parameters": {
+										"instance-variable": "Health",
+										"comparison": 3,
+										"value": "25"
+									}
+								},
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "Kin_Healthbar",
+									"sid": 813174522797372,
+									"parameters": {
+										"instance-variable": "Health",
+										"comparison": 4,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 982980171610538,
+									"parameters": {
+										"seconds": "0.5"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 880802557809820,
+									"parameters": {
+										"variable": "Kin_Turn",
+										"value": "true"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 855401639328785,
+									"parameters": {
+										"variable": "Kin_Damage",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 835896206892840,
+									"parameters": {
+										"variable": "Kin_Block",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 525688957397131,
+									"parameters": {
+										"variable": "SM_Intent",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 679315414934603,
+									"parameters": {
+										"variable": "SM_Turn",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 919586714031010,
+									"parameters": {
+										"variable": "SM_Damage",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 359909316790700,
+									"parameters": {
+										"variable": "SM_Block",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 959979449486411,
+									"parameters": {
+										"variable": "SM_Buff",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 160927198946192,
+									"parameters": {
+										"variable": "SM_Debuff",
+										"value": "false"
+									}
+								},
+								{
+									"id": "remove-layer",
+									"objectClass": "System",
+									"sid": 692332260042274,
+									"parameters": {
+										"layer": "\"combat\""
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 257429997055853,
+									"parameters": {
+										"variable": "combat_triggered3",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 559433078755744,
+									"parameters": {
+										"variable": "IsDialoguePlaying",
+										"value": "true"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "wbox",
+									"sid": 406496778102848,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "text16",
+									"sid": 353828902949219,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "typewriter-text",
+									"objectClass": "text16",
+									"sid": 910531782827403,
+									"parameters": {
+										"text": "\"???: Rarrghh...\"",
+										"duration": "1"
+									}
+								},
+								{
+									"id": "wait-for-signal",
+									"objectClass": "System",
+									"sid": 925871818687265,
+									"parameters": {
+										"tag": "\"ShiftPressed\""
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "wbox",
+									"sid": 360427715556315,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "text16",
+									"sid": 268662810792058,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "wendigo",
+									"sid": 326875329276782,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "star",
+									"sid": 867795431131615,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "wendigo3",
+									"sid": 104037215663081,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 221255551756519,
+									"parameters": {
+										"seconds": "0.3"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "wendigo3",
+									"sid": 154681619241521,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "wendigo4",
+									"sid": 968811202064363,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 560060487776746,
+									"parameters": {
+										"seconds": "0.3"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "wendigo4",
+									"sid": 550700573447064,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 746227164768491,
+									"parameters": {
+										"seconds": "0.5"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "box10",
+									"sid": 483962274251545,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "text14",
+									"sid": 614735001003533,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "typewriter-text",
+									"objectClass": "text14",
+									"sid": 867140651276437,
+									"parameters": {
+										"text": "\"Kin: ...Strange.\"",
+										"duration": "1"
+									}
+								},
+								{
+									"id": "wait-for-signal",
+									"objectClass": "System",
+									"sid": 897314535388162,
+									"parameters": {
+										"tag": "\"ShiftPressed\""
+									}
+								},
+								{
+									"id": "typewriter-text",
+									"objectClass": "text14",
+									"sid": 786749310749424,
+									"parameters": {
+										"text": "\"\"",
+										"duration": "0"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "box10",
+									"sid": 787123117599093,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "text14",
+									"sid": 417267872933379,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 427776070311249,
+									"parameters": {
+										"variable": "IsDialoguePlaying",
+										"value": "false"
+									}
+								}
+							],
+							"sid": 888373227567767
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "Kin_Healthbar",
+									"sid": 448742095942461,
+									"parameters": {
+										"instance-variable": "Health",
+										"comparison": 3,
+										"value": "0"
+									}
+								},
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "SM_Healthbar",
+									"sid": 365792452271806,
+									"parameters": {
+										"instance-variable": "Health",
+										"comparison": 3,
+										"value": "25"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-text",
+									"objectClass": "Kin_Health",
+									"sid": 880145980121283,
+									"parameters": {
+										"text": "0"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Kin_Healthbar",
+									"sid": 323966568110280,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Kin",
+									"sid": 826693743323251,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "death2",
+									"sid": 807860937105963,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 778436017897927,
+									"parameters": {
+										"seconds": "1"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 112287850292823,
+									"parameters": {
+										"variable": "Kin_Turn",
+										"value": "true"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 114970805387067,
+									"parameters": {
+										"variable": "Kin_Damage",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 347275198444387,
+									"parameters": {
+										"variable": "Kin_Block",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 916120319382597,
+									"parameters": {
+										"variable": "SM_Intent",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 676836150090140,
+									"parameters": {
+										"variable": "SM_Turn",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 660605691164487,
+									"parameters": {
+										"variable": "SM_Damage",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 652453851272850,
+									"parameters": {
+										"variable": "SM_Block",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 957416557456959,
+									"parameters": {
+										"variable": "SM_Buff",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 284449335941269,
+									"parameters": {
+										"variable": "SM_Debuff",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 886061700453602,
+									"parameters": {
+										"variable": "combat_triggered3",
+										"value": "false"
+									}
+								},
+								{
+									"id": "add-to-eventvar",
+									"objectClass": "System",
+									"sid": 574511043270817,
+									"parameters": {
+										"variable": "restart",
+										"value": "1"
+									}
+								}
+							],
+							"sid": 505361558033571
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "Kin_Healthbar",
+									"sid": 249634341546511,
+									"parameters": {
+										"instance-variable": "Health",
+										"comparison": 3,
+										"value": "0"
+									}
+								},
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "SM_Healthbar",
+									"sid": 960674708386109,
+									"parameters": {
+										"instance-variable": "Health",
+										"comparison": 4,
+										"value": "25"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-text",
+									"objectClass": "Kin_Health",
+									"sid": 366735917174539,
+									"parameters": {
+										"text": "0"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Kin_Healthbar",
+									"sid": 312941690706754,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Kin",
+									"sid": 635933218400066,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "death2",
+									"sid": 760450723160993,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 131484502917523,
+									"parameters": {
+										"seconds": "1"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 115478959638256,
+									"parameters": {
+										"variable": "Kin_Turn",
+										"value": "true"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 372553969381004,
+									"parameters": {
+										"variable": "Kin_Damage",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 400284648990559,
+									"parameters": {
+										"variable": "Kin_Block",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 133883154821875,
+									"parameters": {
+										"variable": "SM_Intent",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 530412208999497,
+									"parameters": {
+										"variable": "SM_Turn",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 684544467566145,
+									"parameters": {
+										"variable": "SM_Damage",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 181101571492826,
+									"parameters": {
+										"variable": "SM_Block",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 278884758293626,
+									"parameters": {
+										"variable": "SM_Buff",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 605772501469011,
+									"parameters": {
+										"variable": "SM_Debuff",
+										"value": "false"
+									}
+								},
+								{
+									"id": "set-boolean-eventvar",
+									"objectClass": "System",
+									"sid": 766049541483548,
+									"parameters": {
+										"variable": "combat_triggered3",
+										"value": "false"
+									}
+								},
+								{
+									"id": "add-to-eventvar",
+									"objectClass": "System",
+									"sid": 843845480966437,
+									"parameters": {
+										"variable": "restart",
+										"value": "1"
+									}
+								}
+							],
+							"sid": 171284676557657
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 149874166880364,
+									"parameters": {
+										"variable": "restart",
+										"comparison": 0,
+										"value": "1"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-opacity",
+									"objectClass": "fade",
+									"sid": 968392797436495,
+									"parameters": {
+										"opacity": "0"
+									}
+								},
+								{
+									"id": "tween-one-property",
+									"objectClass": "fade",
+									"sid": 479552979196515,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"fadeout\"",
+										"property": "offsetOpacity",
+										"end-value": "100",
+										"time": "2",
+										"ease": "default",
+										"destroy-on-complete": "no",
+										"loop": "no",
+										"ping-pong": "no",
+										"repeat-count": "1"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 651361159258296,
+									"parameters": {
+										"seconds": "2"
+									}
+								}
+							],
+							"sid": 585808906578561
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "on-tweens-finished",
+									"objectClass": "fade",
+									"sid": 995500940292027,
+									"behaviorType": "Tween",
+									"parameters": {
+										"tags": "\"fadeout\""
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 979427793228946,
+									"parameters": {
+										"variable": "restart",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 154406073439198,
+									"parameters": {
+										"variable": "star_count",
+										"value": "restore"
+									}
+								},
+								{
+									"id": "restart-layout",
+									"objectClass": "System",
+									"sid": 614708530117459
+								}
+							],
+							"sid": 164939186109864
+						}
+					],
+					"sid": 940580712893385
+				}
+			],
+			"sid": 637183463610696
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "Dialogue",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-collision-with-another-object",
+							"objectClass": "Kin",
+							"sid": 131712204793296,
+							"parameters": {
+								"object": "trigger5"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 855163416340662,
+							"parameters": {
+								"variable": "IsDialoguePlaying",
+								"value": "true"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "box10",
+							"sid": 157687707260508,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "text14",
+							"sid": 248909634577505,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
+							"id": "typewriter-text",
+							"objectClass": "text14",
+							"sid": 470944400544614,
+							"parameters": {
+								"text": "\"Kin: I guess I'll take this...\"",
+								"duration": "2"
+							}
+						},
+						{
+							"id": "wait-for-signal",
+							"objectClass": "System",
+							"sid": 455958823811745,
+							"parameters": {
+								"tag": "\"ShiftPressed\""
+							}
+						},
+						{
+							"id": "spawn-another-object",
+							"objectClass": "star",
+							"sid": 469320148392649,
+							"parameters": {
+								"object": "StarParticles",
+								"layer": "\"sprites\"",
+								"image-point": "0",
+								"create-hierarchy": false
+							}
+						},
+						{
+							"id": "destroy",
+							"objectClass": "star",
+							"sid": 622142581226967
+						},
+						{
+							"id": "add-to-eventvar",
+							"objectClass": "System",
+							"sid": 441299328863476,
+							"parameters": {
+								"variable": "Kin_stars",
+								"value": "1"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "box10",
+							"sid": 402867470839784,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "text14",
+							"sid": 589913963381661,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "box11",
+							"sid": 213824251243436,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "text15",
+							"sid": 700073097975085,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
+							"id": "typewriter-text",
+							"objectClass": "text15",
+							"sid": 354021860794905,
+							"parameters": {
+								"text": "\"3 Star Fragments have been added to your inventory.\"",
+								"duration": "2"
+							}
+						},
+						{
+							"id": "wait-for-signal",
+							"objectClass": "System",
+							"sid": 905543515449761,
+							"parameters": {
+								"tag": "\"ShiftPressed\""
+							}
+						},
+						{
+							"id": "add-to-eventvar",
+							"objectClass": "System",
+							"sid": 549847766164758,
+							"parameters": {
+								"variable": "star_count",
+								"value": "3"
+							}
+						},
+						{
+							"id": "set-text",
+							"objectClass": "startext",
+							"sid": 569942248531155,
+							"parameters": {
+								"text": "star_count"
+							}
+						},
+						{
+							"id": "typewriter-text",
+							"objectClass": "text15",
+							"sid": 390143662075580,
+							"parameters": {
+								"text": "\"\"",
+								"duration": "0"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "box11",
+							"sid": 778228185498661,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "text15",
+							"sid": 200601591118447,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "box10",
+							"sid": 193776317458522,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "text14",
+							"sid": 443464692450996,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
+							"id": "typewriter-text",
+							"objectClass": "text14",
+							"sid": 703980949709335,
+							"parameters": {
+								"text": "\"Kin: Haah… hah, fuck, I barely survived that, and it’s not even dead…\"",
+								"duration": "3"
+							}
+						},
+						{
+							"id": "stop",
+							"objectClass": "Soundtrack1",
+							"sid": 257035856447769,
+							"parameters": {
+								"tag": "\"A\""
+							}
+						},
+						{
+							"id": "wait-for-signal",
+							"objectClass": "System",
+							"sid": 829937104549569,
+							"parameters": {
+								"tag": "\"ShiftPressed\""
+							}
+						},
+						{
+							"id": "typewriter-text",
+							"objectClass": "text14",
+							"sid": 469467447794834,
+							"parameters": {
+								"text": "\"Kin: Heavens knows when I have to face it again. If I’m lucky the Stars will strike it down.\"",
+								"duration": "4"
+							}
+						},
+						{
+							"id": "wait-for-signal",
+							"objectClass": "System",
+							"sid": 711202532763323,
+							"parameters": {
+								"tag": "\"ShiftPressed\""
+							}
+						},
+						{
+							"id": "go-to-layout-by-name",
+							"objectClass": "System",
+							"sid": 494656811503401,
+							"parameters": {
+								"layout": "\"River\""
+							}
+						}
+					],
+					"sid": 472910186685515
+				}
+			],
+			"sid": 658875325882787
+		}
+	],
+	"sid": 912789539730152
+}

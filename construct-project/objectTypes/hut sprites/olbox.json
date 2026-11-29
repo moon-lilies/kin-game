@@ -1,0 +1,60 @@
+{
+	"name": "olbox",
+	"plugin-id": "Sprite",
+	"sid": 700115781162227,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 2782,
+						"height": 727,
+						"originX": -0.053378864126527675,
+						"originY": 0.8356258596973866,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 7517449,
+						"collisionPoly": {
+							"points": [
+								0.03882099209202009,
+								0,
+								0.11430625449317038,
+								0.40990371389270974,
+								0.13299784327821712,
+								0.8088033012379643,
+								0.12688713156002876,
+								1,
+								0.07225017972681516,
+								1,
+								0,
+								1,
+								0,
+								1,
+								0,
+								0.36451169188445665,
+								0,
+								0.016506189821182942
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 443962205005778,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

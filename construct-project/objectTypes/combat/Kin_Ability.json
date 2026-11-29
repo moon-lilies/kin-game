@@ -1,0 +1,88 @@
+{
+	"name": "Kin_Ability",
+	"plugin-id": "Sprite",
+	"sid": 740301281593017,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 804,
+						"height": 980,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 3671501,
+						"collisionPoly": {
+							"points": [
+								0.458955223880597,
+								0.007142857142857143,
+								0.8532338308457711,
+								0.18979591836734694,
+								0.9838308457711443,
+								0.5928571428571429,
+								0.9925373134328358,
+								0.6938775510204082,
+								0.9415422885572139,
+								0.8316326530612245,
+								0.8482587064676617,
+								0.926530612244898,
+								0.5398009950248757,
+								1,
+								0.41044776119402987,
+								0.986734693877551,
+								0.022388059701492536,
+								0.7081632653061225,
+								0.0236318407960199,
+								0.47244897959183674,
+								0.15671641791044777,
+								0.1683673469387755
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 957338111285836,
+				"name": "color",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			},
+			{
+				"frames": [
+					{
+						"width": 804,
+						"height": 980,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 6092759,
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 927651345857794,
+				"name": "grey",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

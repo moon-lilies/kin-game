@@ -1,0 +1,60 @@
+{
+	"name": "attack3",
+	"plugin-id": "Sprite",
+	"sid": 469073221723120,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1059,
+						"height": 1311,
+						"originX": 0.01227573182247399,
+						"originY": 0.5659801678108314,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 1971411,
+						"collisionPoly": {
+							"points": [
+								0.5939565627950897,
+								0.04042715484363082,
+								0.898961284230406,
+								0.2845156369183829,
+								0.996222851746931,
+								0.5484363081617086,
+								0.9924457034938622,
+								0.5980167810831426,
+								0.7809254013220019,
+								0.9862700228832952,
+								0.35788479697828135,
+								0.9984744469870328,
+								0.0028328611898017497,
+								0.41189931350114417,
+								0.4305949008498584,
+								0.007627765064836003,
+								0.5231350330500473,
+								0.0015255530129672007
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 448291777698328,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

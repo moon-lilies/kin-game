@@ -1,0 +1,56 @@
+{
+	"name": "beggar",
+	"plugin-id": "Sprite",
+	"sid": 435236538239957,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1073,
+						"height": 1160,
+						"originX": 0.05498602050326188,
+						"originY": 0.5586206896551724,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 3124659,
+						"collisionPoly": {
+							"points": [
+								0.1565703634669152,
+								0.0017241379310344827,
+								0.40354147250698974,
+								0.06206896551724136,
+								0.9412861136999068,
+								0.33620689655172414,
+								0.9972041006523765,
+								0.47586206896551725,
+								0.869524697110904,
+								0.7206896551724138,
+								0.4874184529356943,
+								0.9991379310344828,
+								0.001863932898415657,
+								0.9517241379310345
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 901872271859832,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

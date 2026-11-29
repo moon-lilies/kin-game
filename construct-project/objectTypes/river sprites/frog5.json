@@ -1,0 +1,56 @@
+{
+	"name": "frog5",
+	"plugin-id": "Sprite",
+	"sid": 898244543826827,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1345,
+						"height": 1272,
+						"originX": 0.571003717472119,
+						"originY": 0.49528301886792453,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 516594,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								0.42230483271375463,
+								0.003930817610062893,
+								0.9977695167286246,
+								0.33726415094339623,
+								0.9219330855018587,
+								0.5455974842767296,
+								0.8052044609665427,
+								0.7995283018867925,
+								0.48401486988847586,
+								0.9984276729559748,
+								0.05724907063197026,
+								0.9072327044025157
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 313019230177796,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

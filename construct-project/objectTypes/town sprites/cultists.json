@@ -1,0 +1,58 @@
+{
+	"name": "cultists",
+	"plugin-id": "Sprite",
+	"sid": 607688893083998,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 2162,
+						"height": 1597,
+						"originX": 0.5,
+						"originY": 0.5078271759549154,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 7500542,
+						"collisionPoly": {
+							"points": [
+								0.22987974098057354,
+								0.039448966812773954,
+								0.33580018501387604,
+								0.16530995616781466,
+								0.43940795559666973,
+								0.5397620538509705,
+								0.38020351526364476,
+								0.8985597996242956,
+								0.24468085106382978,
+								0.9348778960551033,
+								0.09296947271045329,
+								0.8935504070131497,
+								0.056429232192414434,
+								0.5472761427676894,
+								0.11702127659574468,
+								0.16781465247338762
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 816435676893372,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

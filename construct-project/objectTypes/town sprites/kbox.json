@@ -1,0 +1,64 @@
+{
+	"name": "kbox",
+	"plugin-id": "Sprite",
+	"sid": 219904907277004,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1163,
+						"height": 292,
+						"originX": 0.8761822871883062,
+						"originY": 0.791095890410959,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 3944238,
+						"collisionPoly": {
+							"points": [
+								0.3671539122957867,
+								0,
+								1,
+								0,
+								1,
+								0,
+								1,
+								0,
+								1,
+								0.9965753424657534,
+								1,
+								0.9965753424657534,
+								0.6766981943250215,
+								0.9965753424657534,
+								0.37231298366294074,
+								0.9965753424657534,
+								0.1461736887360275,
+								0.9965753424657534,
+								0.03697334479793637,
+								0.9965753424657534,
+								0.09716251074806535,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 850386324642411,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

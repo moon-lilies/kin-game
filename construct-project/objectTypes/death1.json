@@ -1,0 +1,58 @@
+{
+	"name": "death1",
+	"plugin-id": "Sprite",
+	"sid": 857247697243408,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 939,
+						"height": 1240,
+						"originX": 0.2364217252396166,
+						"originY": 0.4241935483870968,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 3697836,
+						"collisionPoly": {
+							"points": [
+								0.7646432374866879,
+								0.0016129032258064516,
+								0.88604898828541,
+								0.05,
+								0.9968051118210862,
+								0.125,
+								0.8242811501597445,
+								0.967741935483871,
+								0.516506922257721,
+								0.9919354838709677,
+								0.0362087326943557,
+								0.6895161290322581,
+								0.002129925452609159,
+								0.6193548387096774,
+								0.44621938232161873,
+								0.18467741935483872
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 998930247845548,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

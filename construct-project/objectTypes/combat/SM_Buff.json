@@ -1,0 +1,54 @@
+{
+	"name": "SM_Buff",
+	"plugin-id": "Sprite",
+	"sid": 480443660148341,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 804,
+						"height": 804,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 3408805,
+						"collisionPoly": {
+							"points": [
+								0.95,
+								0.095,
+								0.88,
+								0.33,
+								0.35,
+								0.905,
+								0.05,
+								0.905,
+								0.135,
+								0.36,
+								0.235,
+								0.26
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 518708649466558,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

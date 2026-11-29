@@ -1,0 +1,62 @@
+{
+	"name": "enem1",
+	"plugin-id": "Sprite",
+	"sid": 300375078799202,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 671,
+						"height": 656,
+						"originX": 0.8390461997019374,
+						"originY": 0.4138719512195122,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 6818921,
+						"collisionPoly": {
+							"points": [
+								1,
+								0,
+								1,
+								0.23780487804878048,
+								0.9448584202682563,
+								0.8079268292682927,
+								0.5737704918032787,
+								0.9786585365853658,
+								0.20864381520119224,
+								0.9969512195121951,
+								0.11475409836065574,
+								0.926829268292683,
+								0.004470938897168405,
+								0.35823170731707316,
+								0.06408345752608048,
+								0.2774390243902439,
+								0.26229508196721313,
+								0.10518292682926829,
+								0.496274217585693,
+								0.004573170731707317
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 326044068194073,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

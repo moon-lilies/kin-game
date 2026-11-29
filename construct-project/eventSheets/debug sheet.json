@@ -1,0 +1,28 @@
+{
+	"name": "debug sheet",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 244207489739238
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Kin",
+					"sid": 526666079902183,
+					"parameters": {
+						"animation": "\"attack\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 732479693877906
+		}
+	],
+	"sid": 694425548418420
+}

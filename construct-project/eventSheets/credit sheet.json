@@ -1,0 +1,44 @@
+{
+	"name": "credit sheet",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 204742334007649
+				}
+			],
+			"actions": [
+				{
+					"id": "set-opacity",
+					"objectClass": "fade",
+					"sid": 261416044123058,
+					"parameters": {
+						"opacity": "100"
+					}
+				},
+				{
+					"id": "tween-one-property",
+					"objectClass": "fade",
+					"sid": 427960488462462,
+					"behaviorType": "Tween",
+					"parameters": {
+						"tags": "\"fadein\"",
+						"property": "offsetOpacity",
+						"end-value": "0",
+						"time": "2",
+						"ease": "default",
+						"destroy-on-complete": "no",
+						"loop": "no",
+						"ping-pong": "no",
+						"repeat-count": "1"
+					}
+				}
+			],
+			"sid": 390778843291344
+		}
+	],
+	"sid": 989507315975648
+}

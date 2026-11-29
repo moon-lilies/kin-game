@@ -1,0 +1,21 @@
+{
+	"name": "StarParticles2",
+	"plugin-id": "Particles",
+	"sid": 396760094576784,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"image": {
+		"width": 2397,
+		"height": 2400,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"imageSpriteId": 3140776,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

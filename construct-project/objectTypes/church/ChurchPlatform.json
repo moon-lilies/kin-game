@@ -1,0 +1,27 @@
+{
+	"name": "ChurchPlatform",
+	"plugin-id": "TiledBg",
+	"sid": 487971661799291,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "solid",
+			"name": "Solid",
+			"sid": 401693138683840
+		}
+	],
+	"effectTypes": [],
+	"image": {
+		"width": 250,
+		"height": 250,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"imageSpriteId": 8955789,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

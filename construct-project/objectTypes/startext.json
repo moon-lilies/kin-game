@@ -1,0 +1,15 @@
+{
+	"name": "startext",
+	"plugin-id": "Text",
+	"sid": 936093410243630,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Anchor",
+			"name": "Anchor",
+			"sid": 590463729271467
+		}
+	],
+	"effectTypes": []
+}

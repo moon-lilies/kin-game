@@ -1,0 +1,1081 @@
+{
+	"name": "Hut Sheet",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 333545631807922,
+					"parameters": {
+						"key": 32
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "signal",
+					"objectClass": "System",
+					"sid": 154895642856000,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				}
+			],
+			"sid": 285047858261199
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 869083392310564
+				}
+			],
+			"actions": [
+				{
+					"id": "set-opacity",
+					"objectClass": "fade2",
+					"sid": 785554117415928,
+					"parameters": {
+						"opacity": "100"
+					}
+				},
+				{
+					"id": "tween-one-property",
+					"objectClass": "fade2",
+					"sid": 262913477663695,
+					"behaviorType": "Tween",
+					"parameters": {
+						"tags": "\"fadein\"",
+						"property": "offsetOpacity",
+						"end-value": "0",
+						"time": "2",
+						"ease": "default",
+						"destroy-on-complete": "no",
+						"loop": "no",
+						"ping-pong": "no",
+						"repeat-count": "1"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 771095054885053,
+					"parameters": {
+						"seconds": "3"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 762438836896663,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 740762801967824,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text8",
+					"sid": 585121953621317,
+					"parameters": {
+						"text": "\"???: Ngh...\"",
+						"duration": "1"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 756568413454806,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 952972008630852,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 939307307251583,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 862285463342443,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 533286469207673,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text9",
+					"sid": 112581612093861,
+					"parameters": {
+						"text": "\"???: Oh, you’re awake! Thank goodness. How are you feeling?\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 345277626803943,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Kin2",
+					"sid": 176475153556843,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Kin3",
+					"sid": 401171885888847,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 865176008761356,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 656621335544750,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 387446155893975,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 364039873223817,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text8",
+					"sid": 117738516730201,
+					"parameters": {
+						"text": "\"???: Ugh… so… dizzy… doesn’t hurt as much everywhere as I remember.\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 219832111604667,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 565404890727543,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 449836174353667,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 626768062324678,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 741772889442902,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text9",
+					"sid": 402926351445550,
+					"parameters": {
+						"text": "\"???: Hmm, good, good… looks like the remedy worked, at least somewhat.\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 854084874665006,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 612472218690663,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 903078243609673,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 623529651934795,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 607699773964857,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text8",
+					"sid": 196311934676843,
+					"parameters": {
+						"text": "\"???: Remedy? …where am I? Where are my things?\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 237648537700368,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 282219362795145,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 460000362528414,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 736109341203380,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 996662570561027,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text9",
+					"sid": 673343341127417,
+					"parameters": {
+						"text": "\"???: Relax, dear. You’re in no danger. I’ve still got my wits about me, for now.\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 470862575326505,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text9",
+					"sid": 571473812326064,
+					"parameters": {
+						"text": "\"Hex: Seems you do too. I was known as Hex, once. What do they call you, child?\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 286763709683629,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 276370197113253,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 123451878715397,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 478027448606528,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 801781196561629,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text8",
+					"sid": 824783425813409,
+					"parameters": {
+						"text": "\"???: …Kin. Mother called me Kin.\"",
+						"duration": "1"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 445430604739112,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 946116373514361,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 136450353533431,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 824805460017756,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 436581924538238,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text9",
+					"sid": 982694657109440,
+					"parameters": {
+						"text": "\"Hex: *chuckles* A wishful name, I see. I pray she is remembered well.\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 632507258135504,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 279781900275538,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 955655240739608,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 381409890079450,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 177893752160548,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text8",
+					"sid": 355122483499831,
+					"parameters": {
+						"text": "\"Kin: How did you know she passed?\"",
+						"duration": "1"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 611767614205297,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 312504276110337,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 255498156284784,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 554554006978750,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 565408861278050,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text9",
+					"sid": 410038493505110,
+					"parameters": {
+						"text": "\"Hex: Oh, I know the pain of losing family, dear. I can tell you bear great burdens.\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 934026178248144,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text9",
+					"sid": 434012487231926,
+					"parameters": {
+						"text": "\"Hex: I used to have a daughter, couldn’t have been much older than you when she passed.\"\r\n",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 432680833712603,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 306133125657894,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 454311467842033,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 312667077468495,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 688094653996442,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text8",
+					"sid": 766427602613036,
+					"parameters": {
+						"text": "\"Kin: Oh...\"",
+						"duration": "0.5"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 743090682500572,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 604481631539763,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 134214172432237,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 605587582645068,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 149816239364663,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text9",
+					"sid": 851042714675272,
+					"parameters": {
+						"text": "\"Hex: Enough about that; how is your body? I wasn’t sure you would make it.\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 727653673308081,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text9",
+					"sid": 391074021291226,
+					"parameters": {
+						"text": "\"Hex: The Stars work miracles, but even divinity can only do so much against its own powers.\"",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 298015919465343,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 361098672985156,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 519699524440154,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 595098646588388,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 161877660978038,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text8",
+					"sid": 844173263931829,
+					"parameters": {
+						"text": "\"Kin: Stars?\"",
+						"duration": "0.5"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 397100436917675,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 712129921737624,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 311451257096932,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 386966699775864,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 960563108138100,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text9",
+					"sid": 206057853385193,
+					"parameters": {
+						"text": "\"Hex: Oh yes dear, I had to imbue the Shard you had to save you… Otherwise you would surely have passed.\"",
+						"duration": "5"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 219280791576029,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 720924912301771,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 381125807110658,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 570440630603941,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 551224255548672,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text8",
+					"sid": 443843249080382,
+					"parameters": {
+						"text": "\"Kin: But… doesn’t that mean… I’m going to become one of them? One of those monsters?\"",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 241999881803653,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 157805263684329,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 224204833152912,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 624621810926635,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 800314834982588,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text9",
+					"sid": 249302822805758,
+					"parameters": {
+						"text": "\"Hex: Tchh, monsters… what a silly word. A beast, perhaps, but are we not all beasts under the same Stars? It was all I could do to save you.\"",
+						"duration": "8"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 391803853326182,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text9",
+					"sid": 490392617319732,
+					"parameters": {
+						"text": "\"Hex: You are resilient. The Stars hunger, yes, and if you falter you will be consumed. I have seen it happen more times than I care to recount.\"",
+						"duration": "8"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 296535870835266,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text9",
+					"sid": 884955177192312,
+					"parameters": {
+						"text": "\"Hex: I pray it is not the fate you succumb to, my dear. We have little but our freedom.\"",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 414389563779960,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "olbox",
+					"sid": 144107531622290,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text9",
+					"sid": 279787873675411,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box7",
+					"sid": 648043293294279,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text8",
+					"sid": 951759128814421,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text8",
+					"sid": 341266137609608,
+					"parameters": {
+						"text": "\"Kin: …thank you for your hospitality. I think I should keep moving.\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 386259752513595,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "fade2",
+					"sid": 294298112463629,
+					"parameters": {
+						"opacity": "0"
+					}
+				},
+				{
+					"id": "tween-one-property",
+					"objectClass": "fade2",
+					"sid": 211772079306404,
+					"behaviorType": "Tween",
+					"parameters": {
+						"tags": "\"fadeout\"",
+						"property": "offsetOpacity",
+						"end-value": "100",
+						"time": "2",
+						"ease": "default",
+						"destroy-on-complete": "no",
+						"loop": "no",
+						"ping-pong": "no",
+						"repeat-count": "1"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 731815286559351,
+					"parameters": {
+						"seconds": "2"
+					}
+				},
+				{
+					"id": "go-to-layout-by-name",
+					"objectClass": "System",
+					"sid": 834342639813618,
+					"parameters": {
+						"layout": "\"Swamp\""
+					}
+				}
+			],
+			"sid": 706098306216937
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 773658196340292
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "Soundtrack1",
+					"sid": 825399475457272,
+					"parameters": {
+						"audio-file": "The Old Lady's Hut - 5_6_24, 3.33 PM",
+						"loop": "looping",
+						"volume": "-12",
+						"stereo-pan": "0",
+						"tag-optional": "\"2\""
+					}
+				}
+			],
+			"sid": 703123980974766
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-end-of-layout",
+					"objectClass": "System",
+					"sid": 389713905662715
+				}
+			],
+			"actions": [
+				{
+					"id": "stop",
+					"objectClass": "Soundtrack1",
+					"sid": 615212889914334,
+					"parameters": {
+						"tag": "\"2\""
+					}
+				}
+			],
+			"sid": 949718145859675
+		}
+	],
+	"sid": 297759766554718
+}

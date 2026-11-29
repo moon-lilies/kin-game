@@ -1,0 +1,60 @@
+{
+	"name": "W_Buff",
+	"plugin-id": "Sprite",
+	"sid": 437188921325700,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 804,
+						"height": 980,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 3777650,
+						"collisionPoly": {
+							"points": [
+								0.4502487562189055,
+								0,
+								0.8594527363184079,
+								0.1816326530612245,
+								1,
+								0.6581632653061225,
+								1,
+								0.7040816326530612,
+								0.5161691542288557,
+								1,
+								0.028606965174129355,
+								0.7040816326530612,
+								0,
+								0.5346938775510204,
+								0,
+								0.49387755102040815,
+								0.15298507462686567,
+								0.1653061224489796
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 467768310619598,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

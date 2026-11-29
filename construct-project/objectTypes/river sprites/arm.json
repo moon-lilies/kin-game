@@ -1,0 +1,91 @@
+{
+	"name": "arm",
+	"plugin-id": "Sprite",
+	"sid": 743295368173127,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 139,
+						"height": 427,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 7446076,
+						"collisionPoly": {
+							"points": [
+								0.4244604316546763,
+								0.00234192037470726,
+								0.9928057553956835,
+								0.01639344262295082,
+								0.7338129496402878,
+								0.810304449648712,
+								0.5971223021582733,
+								0.9765807962529274,
+								0.5539568345323741,
+								0.9765807962529274,
+								0.1510791366906475,
+								0.9156908665105387,
+								0.02158273381294964,
+								0.8173302107728337,
+								0.07913669064748201,
+								0.4519906323185012
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 139,
+						"height": 427,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 3184167,
+						"collisionPoly": {
+							"points": [
+								0.920863309352518,
+								0.45199063231850123,
+								0.9784172661870504,
+								0.8173302107728337,
+								0.8489208633093526,
+								0.9156908665105387,
+								0.4460431654676259,
+								0.9765807962529274,
+								0.40287769784172667,
+								0.9765807962529274,
+								0.26618705035971224,
+								0.810304449648712,
+								0.007194244604316502,
+								0.016393442622950838,
+								0.5755395683453237,
+								0.0023419203747072626
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 677696147386427,
+				"name": "Animation 1",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 3
+			}
+		],
+		"subfolders": []
+	}
+}

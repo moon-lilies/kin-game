@@ -1,0 +1,2311 @@
+{
+	"name": "town sheet",
+	"events": [
+		{
+			"eventType": "variable",
+			"name": "prompt",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 477509708419495
+		},
+		{
+			"eventType": "variable",
+			"name": "beggar",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 952236427031792
+		},
+		{
+			"eventType": "variable",
+			"name": "IsDialoguePlaying2",
+			"type": "boolean",
+			"initialValue": "false",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 609589060288172
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "KinMovement5",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 617635683118307,
+							"parameters": {
+								"key": 37
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 573259059623849,
+							"parameters": {
+								"variable": "IsDialoguePlaying2"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-mirrored",
+							"objectClass": "Kin",
+							"sid": 235775873113847,
+							"parameters": {
+								"state": "mirrored"
+							}
+						},
+						{
+							"id": "simulate-control",
+							"objectClass": "Kin",
+							"sid": 706111266772736,
+							"behaviorType": "Platform",
+							"parameters": {
+								"control": "left"
+							}
+						}
+					],
+					"sid": 276887024770924
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 922639825475943,
+							"parameters": {
+								"key": 39
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 331476923589378,
+							"parameters": {
+								"variable": "IsDialoguePlaying2"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-mirrored",
+							"objectClass": "Kin",
+							"sid": 650698236261203,
+							"parameters": {
+								"state": "not-mirrored"
+							}
+						},
+						{
+							"id": "simulate-control",
+							"objectClass": "Kin",
+							"sid": 393138875646713,
+							"behaviorType": "Platform",
+							"parameters": {
+								"control": "right"
+							}
+						}
+					],
+					"sid": 787900103924310
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 674012813449782,
+							"parameters": {
+								"key": 38
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "simulate-control",
+							"objectClass": "Kin",
+							"sid": 930245579908000,
+							"behaviorType": "Platform",
+							"parameters": {
+								"control": "jump"
+							}
+						}
+					],
+					"sid": 964281484741207
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "is-moving",
+							"objectClass": "Kin",
+							"sid": 778102912374206,
+							"behaviorType": "Platform"
+						},
+						{
+							"id": "is-animation-playing",
+							"objectClass": "Kin",
+							"sid": 719169753385531,
+							"parameters": {
+								"animation": "\"jump\""
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "Kin",
+							"sid": 335817841128988,
+							"parameters": {
+								"animation": "\"walk\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 111412051308650
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "is-moving",
+							"objectClass": "Kin",
+							"sid": 614966392849399,
+							"behaviorType": "Platform",
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "Kin",
+							"sid": 223164161597445,
+							"parameters": {
+								"animation": "\"idle\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 164719445338879
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "is-jumping",
+							"objectClass": "Kin",
+							"sid": 331685838212318,
+							"behaviorType": "Platform"
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "Kin",
+							"sid": 403229319981699,
+							"parameters": {
+								"animation": "\"jump\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 111831939852844
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 797278371629530,
+							"parameters": {
+								"variable": "IsDialoguePlaying2"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-ignoring-input",
+							"objectClass": "Kin",
+							"sid": 996118552649010,
+							"behaviorType": "Platform",
+							"parameters": {
+								"input": "start-ignoring"
+							}
+						}
+					],
+					"sid": 563619366247326
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 329039814594251,
+							"parameters": {
+								"variable": "IsDialoguePlaying2"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-ignoring-input",
+							"objectClass": "Kin",
+							"sid": 431224431245996,
+							"behaviorType": "Platform",
+							"parameters": {
+								"input": "stop-ignoring"
+							}
+						},
+						{
+							"id": "set-layer-visible",
+							"objectClass": "System",
+							"sid": 438201945213158,
+							"parameters": {
+								"layer": "\"combat\"",
+								"visibility": "invisible"
+							}
+						}
+					],
+					"sid": 905472876231409
+				}
+			],
+			"sid": 194552619865965
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 253777553576233,
+					"parameters": {
+						"key": 32
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "signal",
+					"objectClass": "System",
+					"sid": 206358514977737,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				}
+			],
+			"sid": 793660031430391
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 173343502135872
+				}
+			],
+			"actions": [
+				{
+					"id": "set-text",
+					"objectClass": "startext",
+					"sid": 740298367127361,
+					"parameters": {
+						"text": "star_count"
+					}
+				},
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 758919416101382,
+					"parameters": {
+						"variable": "IsDialoguePlaying2",
+						"value": "true"
+					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "fade",
+					"sid": 637557102112393,
+					"parameters": {
+						"opacity": "100"
+					}
+				},
+				{
+					"id": "tween-one-property",
+					"objectClass": "fade",
+					"sid": 200080418080660,
+					"behaviorType": "Tween",
+					"parameters": {
+						"tags": "\"fadein\"",
+						"property": "offsetOpacity",
+						"end-value": "0",
+						"time": "2",
+						"ease": "default",
+						"destroy-on-complete": "no",
+						"loop": "no",
+						"ping-pong": "no",
+						"repeat-count": "1"
+					}
+				}
+			],
+			"sid": 521541863994257
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-tweens-finished",
+					"objectClass": "fade",
+					"sid": 473067145123994,
+					"behaviorType": "Tween",
+					"parameters": {
+						"tags": "\"fadein\""
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-visible",
+					"objectClass": "box14",
+					"sid": 452662177974733,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text19",
+					"sid": 630600572471178,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text19",
+					"sid": 887784484713401,
+					"parameters": {
+						"text": "\"Kin: Hmm… this town’s seen better days. Maybe some of the locals have an idea of what’s going on around here.\"",
+						"duration": "5"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 333078590069514,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text19",
+					"sid": 228398104846031,
+					"parameters": {
+						"text": "\"0\"",
+						"duration": "0"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box14",
+					"sid": 962794740653513,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text19",
+					"sid": 677307305227084,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 443564410312290,
+					"parameters": {
+						"variable": "IsDialoguePlaying2",
+						"value": "false"
+					}
+				}
+			],
+			"sid": 513420613208169
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Kin",
+					"sid": 485818826309694,
+					"parameters": {
+						"object": "ttrig"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 517738258203095,
+					"parameters": {
+						"variable": "IsDialoguePlaying2",
+						"value": "true"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "bbox",
+					"sid": 339061076600031,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btext",
+					"sid": 559153110961368,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "btext",
+					"sid": 584305277043329,
+					"parameters": {
+						"text": "\"Beggar: Please… miss… please…\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 970699910160575,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "bbox",
+					"sid": 742198833940960,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btext",
+					"sid": 549306493101909,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box15",
+					"sid": 101110830374554,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text20",
+					"sid": 851617950434814,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text20",
+					"sid": 429857781432825,
+					"parameters": {
+						"text": "\"Kin: Um… can I help you, sir?\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 564466045452332,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box15",
+					"sid": 466981039897356,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text20",
+					"sid": 575690840860185,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "bbox",
+					"sid": 319998501586987,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btext",
+					"sid": 401418765437130,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "btext",
+					"sid": 184590378493239,
+					"parameters": {
+						"text": "\"Beggar: Please, I can smell it… I can SMELL it!\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 984655116875811,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "bbox",
+					"sid": 262872395458921,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btext",
+					"sid": 451122747982437,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box15",
+					"sid": 623379345844325,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text20",
+					"sid": 418488957502872,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text20",
+					"sid": 723679056558575,
+					"parameters": {
+						"text": "\"Kin: Uhh…\"",
+						"duration": "0.5"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 242557833328467,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box15",
+					"sid": 466737516536834,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text20",
+					"sid": 818787854913425,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "bbox",
+					"sid": 111290318214060,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btext",
+					"sid": 730953788179312,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "btext",
+					"sid": 585489640015323,
+					"parameters": {
+						"text": "\"Beggar: I can SMELL the Starlight! Give it to me! It’s mine! MINE!\"",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 955130413966156,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "bbox",
+					"sid": 805742884835810,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btext",
+					"sid": 592494593307585,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box15",
+					"sid": 385841513665923,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text20",
+					"sid": 385655044008506,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text20",
+					"sid": 342643486735107,
+					"parameters": {
+						"text": "\"Kin: Listen, I don’t want to hurt you, but you need to back up. You’re not well.\"",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 401301191929121,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box15",
+					"sid": 205656623671730,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text20",
+					"sid": 757085620224635,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "bbox",
+					"sid": 502772796972805,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btext",
+					"sid": 100436906297193,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "btext",
+					"sid": 345367405677211,
+					"parameters": {
+						"text": "\"Beggar: Please… please, just a taste… please…\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 464222831264129,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "bbox",
+					"sid": 654447063564661,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btext",
+					"sid": 655873150919452,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box15",
+					"sid": 350337409324444,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text20",
+					"sid": 252770161639253,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text20",
+					"sid": 947028210119098,
+					"parameters": {
+						"text": "\"Kin: …poor bastard. I can’t tell if this is normal… I don’t know if staying alive is worth ending up like him.\"",
+						"duration": "5"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 237928435349511,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text19",
+					"sid": 337840353259251,
+					"parameters": {
+						"text": "\"0\"",
+						"duration": "0"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box15",
+					"sid": 848841039995768,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text20",
+					"sid": 295422876355453,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 966087008755075,
+					"parameters": {
+						"variable": "prompt",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 235650508308657
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 921453488157397,
+					"parameters": {
+						"variable": "prompt",
+						"comparison": 0,
+						"value": "1"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 305998045704490,
+					"parameters": {
+						"variable": "star_count",
+						"comparison": 1,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-visible",
+					"objectClass": "box11",
+					"sid": 537772481498018,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text15",
+					"sid": 478558061045696,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "text15",
+					"sid": 353123945905144,
+					"parameters": {
+						"text": "\"Give the beggar a star? (enter = yes) (backspace = no)\""
+					}
+				}
+			],
+			"sid": 374371515970818
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 845472806104731,
+					"parameters": {
+						"key": 13
+					}
+				},
+				{
+					"id": "is-visible",
+					"objectClass": "box11",
+					"sid": 741895797655000
+				}
+			],
+			"actions": [
+				{
+					"id": "subtract-from-eventvar",
+					"objectClass": "System",
+					"sid": 716626570467256,
+					"parameters": {
+						"variable": "star_count",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "startext",
+					"sid": 203259356418192,
+					"parameters": {
+						"text": "star_count"
+					}
+				},
+				{
+					"id": "destroy",
+					"objectClass": "box11",
+					"sid": 508690127785580
+				},
+				{
+					"id": "destroy",
+					"objectClass": "text15",
+					"sid": 560654091981137
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "bbox",
+					"sid": 338551734997102,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btext",
+					"sid": 423665328766485,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "btext",
+					"sid": 858865397540840,
+					"parameters": {
+						"text": "\"Beggar: Thank you! Oh THANK YOU!\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 976297716749665,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "bbox",
+					"sid": 234989611638753,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btext",
+					"sid": 935136876297954,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 734368403510249,
+					"parameters": {
+						"variable": "IsDialoguePlaying2",
+						"value": "false"
+					}
+				},
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 320012740665504,
+					"parameters": {
+						"variable": "beggar",
+						"value": "1"
+					}
+				},
+				{
+					"id": "destroy",
+					"objectClass": "ttrig",
+					"sid": 112354373592764
+				}
+			],
+			"sid": 780742579810794
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 374105702695817,
+					"parameters": {
+						"key": 8
+					}
+				},
+				{
+					"id": "is-visible",
+					"objectClass": "box11",
+					"sid": 462628232145668
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "box11",
+					"sid": 788573271317163
+				},
+				{
+					"id": "destroy",
+					"objectClass": "text15",
+					"sid": 708362797601177
+				},
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 597055424495699,
+					"parameters": {
+						"variable": "IsDialoguePlaying2",
+						"value": "false"
+					}
+				},
+				{
+					"id": "destroy",
+					"objectClass": "ttrig",
+					"sid": 263004688256758
+				}
+			],
+			"sid": 311444371297487
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 560581666781722,
+					"parameters": {
+						"variable": "prompt",
+						"comparison": 0,
+						"value": "1"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 295903697092837,
+					"parameters": {
+						"variable": "star_count",
+						"comparison": 0,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 805924529876349,
+					"parameters": {
+						"variable": "IsDialoguePlaying2",
+						"value": "false"
+					}
+				},
+				{
+					"id": "destroy",
+					"objectClass": "ttrig",
+					"sid": 894667755956952
+				}
+			],
+			"sid": 517934156553024
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Kin",
+					"sid": 609663525768122,
+					"parameters": {
+						"object": "ttrig2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 630542162417030,
+					"parameters": {
+						"variable": "IsDialoguePlaying2",
+						"value": "true"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "cbox",
+					"sid": 843891071962445,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ctext",
+					"sid": 260404817698062,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "ctext",
+					"sid": 105681299158676,
+					"parameters": {
+						"text": "\"Masked fanatic: Ancestors, bear WITNESS! With the power of the heavens, we will rise!\"",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 364485946754437,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "cbox",
+					"sid": 231950771427398,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ctext",
+					"sid": 407524395962478,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box16",
+					"sid": 572707210459811,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text21",
+					"sid": 344863558432616,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text21",
+					"sid": 564077838268324,
+					"parameters": {
+						"text": "\"Kin: Good grief, is anyone in this town normal?\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 417580861930271,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text21",
+					"sid": 284859621295334,
+					"parameters": {
+						"text": "\"0\"",
+						"duration": "0"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box16",
+					"sid": 432737497127051,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text21",
+					"sid": 553931640959888,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 697471836654535,
+					"parameters": {
+						"variable": "IsDialoguePlaying2",
+						"value": "false"
+					}
+				},
+				{
+					"id": "destroy",
+					"objectClass": "ttrig2",
+					"sid": 632924798696751
+				}
+			],
+			"sid": 758093257398531
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Kin",
+					"sid": 632939377217544,
+					"parameters": {
+						"object": "ttrig3"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 865464800980397,
+					"parameters": {
+						"variable": "IsDialoguePlaying2",
+						"value": "true"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box17",
+					"sid": 283012911379616,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text22",
+					"sid": 225208434466265,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text22",
+					"sid": 380051360062838,
+					"parameters": {
+						"text": "\"Kin: Hey, mind telling me what’s going on here?\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 984008275437407,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box17",
+					"sid": 706472047938563,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text22",
+					"sid": 536706494794691,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "cbox2",
+					"sid": 708414325501984,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ctext2",
+					"sid": 159136216773631,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "ctext2",
+					"sid": 946373264758819,
+					"parameters": {
+						"text": "\"Member: They’ve gone crazy. All of them, drunk on Starlight.\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 780661829442923,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "ctext2",
+					"sid": 391214410102569,
+					"parameters": {
+						"text": "\"Member: They think it’s the nectar of the Gods, that the Starfall will beckon forth a new age.\"",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 764848106802848,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "ctext2",
+					"sid": 124803098797593,
+					"parameters": {
+						"text": "\"Member: Only a matter of time until every one of them ends up like Ankha…\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 668891763638363,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "cbox2",
+					"sid": 518948193483810,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ctext2",
+					"sid": 573320999261293,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box17",
+					"sid": 835286323713962,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text22",
+					"sid": 797373902291000,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text22",
+					"sid": 161610363818493,
+					"parameters": {
+						"text": "\"Kin: Ankha?\"",
+						"duration": "1"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 898635963505800,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box17",
+					"sid": 967416063210174,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text22",
+					"sid": 977001716722441,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "cbox2",
+					"sid": 451888278631965,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ctext2",
+					"sid": 415944501070621,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "ctext2",
+					"sid": 760971517749472,
+					"parameters": {
+						"text": "\"Member: Ah, haven’t met her yet? Well… I think you’ll recognize her when you do.\"",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 208424882590955,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "ctext2",
+					"sid": 627195477550543,
+					"parameters": {
+						"text": "\"Member: A sight to behold, some might say… all in the name of that poor bastard child, she’d say if she could still talk.\"",
+						"duration": "6"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 800685491758553,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "ctext2",
+					"sid": 775175316837854,
+					"parameters": {
+						"text": "\"Member: The power of kin, I suppose.\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 405499592807096,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "cbox2",
+					"sid": 480395306068163,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ctext2",
+					"sid": 739225331948139,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box17",
+					"sid": 487280435469944,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text22",
+					"sid": 204292244901791,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text22",
+					"sid": 586576234062197,
+					"parameters": {
+						"text": "\"Kin: ...\"",
+						"duration": "1"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 382906707473419,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text22",
+					"sid": 627251394505575,
+					"parameters": {
+						"text": "\"Kin: But the worshippers... you’re one of them, no?\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 803283015299329,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box17",
+					"sid": 100284068677384,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text22",
+					"sid": 353151684238776,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "cbox2",
+					"sid": 538343164783230,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ctext2",
+					"sid": 615605206348083,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "ctext2",
+					"sid": 587785136235045,
+					"parameters": {
+						"text": "\"Member: *shrugs* Who isn’t round these parts? If you dare to slander the Divine Cosmos, be my guest. \"",
+						"duration": "5"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 513434469803203,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "ctext2",
+					"sid": 715486819674633,
+					"parameters": {
+						"text": "\"Member: You can join the rest of the corpses. Might as well blend in where I can.\"",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 113485777744467,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "cbox2",
+					"sid": 176495216548914,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ctext2",
+					"sid": 428136404032996,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box17",
+					"sid": 856044014060009,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text22",
+					"sid": 258547488604703,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text22",
+					"sid": 560485978642724,
+					"parameters": {
+						"text": "\"Kin: …bizarre.\"",
+						"duration": "1"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 169866877111858,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text22",
+					"sid": 591160335980949,
+					"parameters": {
+						"text": "\"\"",
+						"duration": "0"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box17",
+					"sid": 825493025840066,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text22",
+					"sid": 624749619647393,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 791546425448283,
+					"parameters": {
+						"variable": "IsDialoguePlaying2",
+						"value": "false"
+					}
+				},
+				{
+					"id": "destroy",
+					"objectClass": "ttrig3",
+					"sid": 460769255445784
+				}
+			],
+			"sid": 295952108236648
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Kin",
+					"sid": 879617636284717,
+					"parameters": {
+						"object": "ttrig4"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 595745013857339,
+					"parameters": {
+						"variable": "IsDialoguePlaying2",
+						"value": "true"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box18",
+					"sid": 299326363440256,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text23",
+					"sid": 612951222758231,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text23",
+					"sid": 925622635380709,
+					"parameters": {
+						"text": "\"Kin: Oh… oh my.\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 690223518878984,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box18",
+					"sid": 902631352528648,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text23",
+					"sid": 532480508886645,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "mbox",
+					"sid": 686950919820174,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "mtext",
+					"sid": 500508452862255,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "mtext",
+					"sid": 533472652924576,
+					"parameters": {
+						"text": "\"Mother: *growls* Grrnhhh… sta… awayy…\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 881524296316201,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "mbox",
+					"sid": 353637099020025,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "mtext",
+					"sid": 772353874789320,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "kbox",
+					"sid": 713946792238048,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ktext",
+					"sid": 965461137386022,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "ktext",
+					"sid": 781820969694924,
+					"parameters": {
+						"text": "\"Boy: *watches nervously, shielding himself behind his mother’s figure but terrified of her nonetheless*\"",
+						"duration": "5"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 113019950949298,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "kbox",
+					"sid": 960150339812392,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ktext",
+					"sid": 528989367719552,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box18",
+					"sid": 280203198499837,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text23",
+					"sid": 103558700178320,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text23",
+					"sid": 570104487278125,
+					"parameters": {
+						"text": "\"Kin: Beasts… not monsters, beasts… I suppose that’s what she meant.\"",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 452931111628229,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text23",
+					"sid": 377776927065067,
+					"parameters": {
+						"text": "\"Kin: *gazes at the beast mother for a few seconds longer*\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 550129143757167,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text23",
+					"sid": 458088192426043,
+					"parameters": {
+						"text": "\"Kin: …damn, I don’t know if I’d rather live in such a state or die…\"",
+						"duration": "3"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 378022399553256,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text23",
+					"sid": 995118983029135,
+					"parameters": {
+						"text": "\"\"",
+						"duration": "0"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box18",
+					"sid": 201814749984147,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text23",
+					"sid": 252189478534113,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 965567161194701,
+					"parameters": {
+						"variable": "IsDialoguePlaying2",
+						"value": "false"
+					}
+				},
+				{
+					"id": "destroy",
+					"objectClass": "ttrig4",
+					"sid": 772170286303340
+				}
+			],
+			"sid": 420609475548746
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Kin",
+					"sid": 839485026574782,
+					"parameters": {
+						"object": "ttrig5"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 105345654964081,
+					"parameters": {
+						"variable": "IsDialoguePlaying2",
+						"value": "true"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "cbox3",
+					"sid": 276523411373877,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ctext3",
+					"sid": 295576720588339,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "ctext3",
+					"sid": 294466339989466,
+					"parameters": {
+						"text": "\"Cultist: Ah, a child of the Divine Heavens!\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 970493930447578,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "cbox3",
+					"sid": 839944720809050,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ctext3",
+					"sid": 929067739173922,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box18",
+					"sid": 559139009583619,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text23",
+					"sid": 156262576584267,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "text23",
+					"sid": 372001954779532,
+					"parameters": {
+						"text": "\"Kin: Oh no, I’m not…\"",
+						"duration": "2"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 456056949555520,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "box18",
+					"sid": 394325632591654,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "text23",
+					"sid": 431340609466050,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "cbox3",
+					"sid": 958009919902888,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ctext3",
+					"sid": 533635093039374,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "typewriter-text",
+					"objectClass": "ctext3",
+					"sid": 106998646542531,
+					"parameters": {
+						"text": "\"Cultist: Come, come, dear, join us! All are welcome under the Heavens’ generosity.\"",
+						"duration": "4"
+					}
+				},
+				{
+					"id": "wait-for-signal",
+					"objectClass": "System",
+					"sid": 449213135967527,
+					"parameters": {
+						"tag": "\"ShiftPressed\""
+					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "fade",
+					"sid": 170223410852338,
+					"parameters": {
+						"opacity": "0"
+					}
+				},
+				{
+					"id": "tween-one-property",
+					"objectClass": "fade",
+					"sid": 872286527783849,
+					"behaviorType": "Tween",
+					"parameters": {
+						"tags": "\"fadeout\"",
+						"property": "offsetOpacity",
+						"end-value": "100",
+						"time": "2",
+						"ease": "default",
+						"destroy-on-complete": "no",
+						"loop": "no",
+						"ping-pong": "no",
+						"repeat-count": "1"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 702372551209516,
+					"parameters": {
+						"seconds": "2"
+					}
+				},
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 710591693189130,
+					"parameters": {
+						"layout": "Church Interior"
+					}
+				}
+			],
+			"sid": 927610123745566
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 790885477239744
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "Soundtrack1",
+					"sid": 788620266751404,
+					"parameters": {
+						"audio-file": "Cityscape - 4_29_24, 5.26 PM",
+						"loop": "looping",
+						"volume": "-12",
+						"stereo-pan": "0",
+						"tag-optional": "\"4\""
+					}
+				}
+			],
+			"sid": 917849788158720
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-end-of-layout",
+					"objectClass": "System",
+					"sid": 179043811447826
+				}
+			],
+			"actions": [
+				{
+					"id": "stop",
+					"objectClass": "Soundtrack1",
+					"sid": 161877676290557,
+					"parameters": {
+						"tag": "\"4\""
+					}
+				}
+			],
+			"sid": 593111681650782
+		}
+	],
+	"sid": 680577205677084
+}

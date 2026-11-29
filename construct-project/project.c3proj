@@ -1,0 +1,748 @@
+{
+	"projectFormatVersion": 1,
+	"savedWithRelease": 38802,
+	"name": "Kin",
+	"runtime": "c3",
+	"useWorker": "auto",
+	"bundleAddons": false,
+	"usedAddons": [
+		{
+			"type": "plugin",
+			"id": "Audio",
+			"name": "Audio",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Keyboard",
+			"name": "Keyboard",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Particles",
+			"name": "Particles",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Sprite",
+			"name": "Sprite",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Text",
+			"name": "Text",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "TiledBg",
+			"name": "Tiled Background",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Anchor",
+			"name": "Anchor",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Platform",
+			"name": "Platform",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Tween",
+			"name": "Tween",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "scrollto",
+			"name": "Scroll To",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "solid",
+			"name": "Solid",
+			"author": "Scirra",
+			"bundled": false
+		}
+	],
+	"uniqueId": "z19l99jslbt",
+	"objectTypes": {
+		"items": [
+			"Keyboard",
+			"startext",
+			"StarParticles",
+			"Sprite5",
+			"Kin",
+			"center",
+			"Sprite6",
+			"fireflies",
+			"Soundtrack1",
+			"star",
+			"Sprite",
+			"fade",
+			"WaterIntersection",
+			"WaterMovement",
+			"Sprite8",
+			"death1",
+			"death2",
+			"starcount",
+			"Kin6",
+			"center2",
+			"death3",
+			"Sprite9",
+			"StarParticles2",
+			"death4",
+			"fire",
+			"Sprite12",
+			"Sprite13",
+			"wdead",
+			"Sprite14",
+			"Sprite15",
+			"Sprite16",
+			"Untitled_Artwork"
+		],
+		"subfolders": [
+			{
+				"items": [
+					"Ground",
+					"TutorialBackground",
+					"TutorialBackground2",
+					"TutorialBackground3",
+					"Woods",
+					"Woods2",
+					"Woods3",
+					"Ground2",
+					"wall",
+					"BackmostTrees",
+					"MiddleTrees",
+					"FrontTrees",
+					"LeftTree",
+					"Middle_RightTree",
+					"Grass3",
+					"Grass4"
+				],
+				"subfolders": [],
+				"name": "Tutorial BG"
+			},
+			{
+				"items": [
+					"DetailTutorial",
+					"Enemy",
+					"DialogueBoxes",
+					"KinDialogue",
+					"trigger1",
+					"trigger2",
+					"trigger3",
+					"SmallDialogue",
+					"EnemyDialogue",
+					"DetailTutorialLTREE",
+					"tutorialbox",
+					"combattext",
+					"thorn"
+				],
+				"subfolders": [],
+				"name": "Tutorial sprites"
+			},
+			{
+				"items": [
+					"Bed",
+					"Kin2",
+					"oldlady",
+					"fade2",
+					"box7",
+					"text8",
+					"olbox",
+					"text9",
+					"Kin3",
+					"text10"
+				],
+				"subfolders": [],
+				"name": "hut sprites"
+			},
+			{
+				"items": [
+					"Hut",
+					"HutNoTable",
+					"HutFLoor",
+					"HutNoTable2",
+					"CuteHut",
+					"WoodFloors",
+					"DecoratedShelves",
+					"shelves"
+				],
+				"subfolders": [],
+				"name": "hut BG"
+			},
+			{
+				"items": [
+					"Ground3",
+					"TutorialBackground4",
+					"TutorialBackground5",
+					"Woods5",
+					"DetailTutorial3"
+				],
+				"subfolders": [],
+				"name": "Tutorial2 BG"
+			},
+			{
+				"items": [
+					"DetailTutorial2",
+					"fade3",
+					"Enemy2",
+					"Kin4",
+					"star2",
+					"box8",
+					"box9",
+					"text12",
+					"text13",
+					"Kin5"
+				],
+				"subfolders": [],
+				"name": "Tutorial2 sprites"
+			},
+			{
+				"items": [
+					"BG_Black",
+					"fade4",
+					"Kin_Ability",
+					"Kin_Armor",
+					"Kin_Attack",
+					"Kin_Damage",
+					"Kin_Defend",
+					"Kin_Health",
+					"Kin_Healthbar",
+					"Kin_Item",
+					"Kin_Menu",
+					"Menu",
+					"Player_Cursor",
+					"SM_Armor",
+					"SM_Damage",
+					"SM_Health",
+					"SM_Healthbar",
+					"SwampMonster",
+					"Menu_Select",
+					"SM_Buff",
+					"SM_Debuff",
+					"SM_Attack",
+					"SM_Defend",
+					"kcd",
+					"kcdtext",
+					"attack1",
+					"attack2",
+					"combattext2",
+					"Sprite7",
+					"attack3",
+					"attack4"
+				],
+				"subfolders": [],
+				"name": "combat"
+			},
+			{
+				"items": [
+					"LilyPad",
+					"SwampBackground",
+					"Water",
+					"grass",
+					"wall2",
+					"TutorialBackground6",
+					"TutorialBackground7",
+					"wall3",
+					"wall4",
+					"cattails",
+					"cattails2",
+					"largeswamptree",
+					"lilypaddetail",
+					"swampvines"
+				],
+				"subfolders": [],
+				"name": "swamp BG"
+			},
+			{
+				"items": [
+					"star3",
+					"trigger4",
+					"box10",
+					"text14",
+					"box11",
+					"wendigo",
+					"trigger5",
+					"box12",
+					"wbox",
+					"fade5",
+					"enem1",
+					"enem2",
+					"enem3",
+					"text15",
+					"trigger6",
+					"wendigo3",
+					"wendigo4",
+					"text16",
+					"smallswamptrees",
+					"swampvines2",
+					"enem4",
+					"enem5",
+					"enem7",
+					"wendigo5",
+					"wendigo6",
+					"trigger7",
+					"trigger8"
+				],
+				"subfolders": [],
+				"name": "swamp sprites"
+			},
+			{
+				"items": [
+					"Kin7",
+					"Sprite2",
+					"beggar",
+					"box14",
+					"text19",
+					"Sprite4",
+					"ttrig",
+					"box15",
+					"text20",
+					"bbox",
+					"btext",
+					"cultists",
+					"ttrig2",
+					"box16",
+					"text21",
+					"cbox",
+					"ctext",
+					"member",
+					"ttrig3",
+					"box17",
+					"text22",
+					"cbox2",
+					"ctext2",
+					"mother",
+					"ttrig4",
+					"mbox",
+					"mtext",
+					"kbox",
+					"ktext",
+					"box18",
+					"text23",
+					"ttrig5",
+					"cbox3",
+					"ctext3",
+					"leader",
+					"basictown",
+					"bbox2"
+				],
+				"subfolders": [],
+				"name": "town sprites"
+			},
+			{
+				"items": [
+					"TutorialBackground8",
+					"grass2",
+					"Kin8",
+					"wendigo2",
+					"box19",
+					"text24",
+					"km1",
+					"km2",
+					"km3",
+					"Sprite3",
+					"text25",
+					"fade7"
+				],
+				"subfolders": [],
+				"name": "end"
+			},
+			{
+				"items": [
+					"black",
+					"Kin_Ability2",
+					"Kin_Armor2",
+					"Kin_Attack2",
+					"Kin_Damage2",
+					"Kin_Defend2",
+					"Kin_Health2",
+					"Kin_Healthbar2",
+					"Kin_Item2",
+					"Kin_Menu2",
+					"Menu2",
+					"Menu_Select2",
+					"Player_Cursor2",
+					"W_Armor",
+					"W_Attack",
+					"W_Buff",
+					"W_Damage",
+					"W_Debuff",
+					"W_Defend",
+					"W_Health",
+					"W_Healthbar",
+					"CombatW"
+				],
+				"subfolders": [],
+				"name": "Wendigo"
+			},
+			{
+				"items": [
+					"churchinterior",
+					"ChurchPlatform",
+					"member2",
+					"ChurchPlatform2"
+				],
+				"subfolders": [],
+				"name": "church"
+			},
+			{
+				"items": [
+					"box13",
+					"fbox",
+					"text17",
+					"ftext",
+					"frog",
+					"frog2",
+					"frog3",
+					"frog4",
+					"frog5",
+					"fattack",
+					"arm",
+					"guy",
+					"guy2",
+					"fbox2",
+					"guy3",
+					"guy4",
+					"guy5",
+					"guy6"
+				],
+				"subfolders": [],
+				"name": "river sprites"
+			},
+			{
+				"items": [
+					"Sprite11",
+					"Sprite10",
+					"mbeggar",
+					"bigstar"
+				],
+				"subfolders": [],
+				"name": "starcrash"
+			}
+		]
+	},
+	"autosaveData": null,
+	"containers": [],
+	"families": {
+		"items": [],
+		"subfolders": []
+	},
+	"layouts": {
+		"items": [
+			"title",
+			"Tutorial",
+			"Hut",
+			"Swamp",
+			"Combat_SM",
+			"Combat_SM2",
+			"Tutorial2!!",
+			"Town",
+			"End",
+			"Wendigo1",
+			"debug",
+			"Church Interior",
+			"River",
+			"River2",
+			"river3",
+			"starcrash",
+			"wendigo2",
+			"credits"
+		],
+		"subfolders": []
+	},
+	"eventSheets": {
+		"items": [
+			"Tutorial Sheet",
+			"Hut Sheet",
+			"Swamp Sheet",
+			"Combat_SM Sheet",
+			"Event sheet 1",
+			"tutorial2 sheet",
+			"town sheet",
+			"end sheet",
+			"Wendigo1 sheet",
+			"debug sheet",
+			"church sheet",
+			"River sheet",
+			"River2 sheet",
+			"river3 sheet",
+			"starcrash sheet",
+			"wendigo2 sheet",
+			"title sheet",
+			"credit sheet"
+		],
+		"subfolders": []
+	},
+	"rootFileFolders": {
+		"script": {
+			"items": [],
+			"subfolders": []
+		},
+		"sound": {
+			"items": [
+				{
+					"name": "metallic-kitchen-tools-clatter-100181.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 276334851745383,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "unsheathingsmallknife-99372.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 256014855122362,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "wooden-trunk-latch-1-183944.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 950355237241210,
+					"file-info": {
+						"purpose": "none"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"music": {
+			"items": [
+				{
+					"name": "Welcome to the Woods.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 196246609752370,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "The Old Lady's Hut - 4_28_24, 3.32 PM.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 505293790908800,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Cityscape - 4_29_24, 5.26 PM.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 585851193224501,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "It's a Fight Scene - 4_29_24, 5.49 PM.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 792051079017823,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "The End is in Sight - 5_6_24, 3.53 PM.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 866967147816507,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "The Old Lady's Hut - 5_6_24, 3.33 PM.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 371349151579089,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "foresty idk - 5_6_24, 3.37 PM.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 784514214644026,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Churchscape - 5_6_24, 3.35 PM.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 201903187501696,
+					"file-info": {
+						"purpose": "none"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"video": {
+			"items": [],
+			"subfolders": []
+		},
+		"font": {
+			"items": [],
+			"subfolders": []
+		},
+		"icon": {
+			"items": [
+				{
+					"name": "icon-16.png",
+					"type": "image/png",
+					"sid": 728418612925299,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-32.png",
+					"type": "image/png",
+					"sid": 341172595436814,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-64.png",
+					"type": "image/png",
+					"sid": 827334186618053,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-128.png",
+					"type": "image/png",
+					"sid": 581630986832172,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-256.png",
+					"type": "image/png",
+					"sid": 541581321376789,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-512.png",
+					"type": "image/png",
+					"sid": 191215254277230,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "loading-logo.png",
+					"type": "image/png",
+					"sid": 909758018611220,
+					"icon-info": {
+						"purpose": "loading-logo"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"general": {
+			"items": [],
+			"subfolders": []
+		}
+	},
+	"timelines": {
+		"items": [
+			"Timeline 1"
+		],
+		"subfolders": [
+			{
+				"items": [],
+				"subfolders": []
+			}
+		]
+	},
+	"flowcharts": {
+		"items": [],
+		"subfolders": []
+	},
+	"properties": {
+		"description": "",
+		"version": "1.0.0.0",
+		"author": "",
+		"authorEmail": "",
+		"authorWebsite": "",
+		"appId": "",
+		"pixelRounding": false,
+		"zAxisScale": "normalized",
+		"fov": 0.7853981633974483,
+		"useLoaderLayout": false,
+		"fullscreenMode": "letterbox-scale",
+		"fullscreenQuality": "high",
+		"viewportFit": "auto",
+		"backgroundColor": [
+			0,
+			0,
+			0,
+			0
+		],
+		"splashColor": [
+			1,
+			1,
+			1,
+			0
+		],
+		"useThemeColor": false,
+		"themeColor": [
+			1,
+			1,
+			1,
+			0
+		],
+		"orientations": "landscape",
+		"webgpu": "auto",
+		"gpuPreference": "high-performance",
+		"scriptsType": "module",
+		"framerateMode": "vsync",
+		"compositingMode": "standard",
+		"sampling": "trilinear",
+		"downscaling": "medium",
+		"renderingMode": "auto",
+		"anisotropicFiltering": "auto",
+		"zNear": 1,
+		"zFar": 10000,
+		"maxSpriteSheetSize": 2048,
+		"loaderStyle": "splash",
+		"preloadSounds": true,
+		"cordovaiOSScheme": "app",
+		"cordovaAndroidScheme": "https",
+		"autoReloadScriptsOnPreview": false,
+		"exportFileStructure": "folders",
+		"uidAllocationMode": "increment"
+	},
+	"viewportWidth": 1920,
+	"viewportHeight": 1080,
+	"firstLayout": null
+}

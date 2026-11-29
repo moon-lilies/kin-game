@@ -1,0 +1,50 @@
+{
+	"name": "DetailTutorial",
+	"plugin-id": "Sprite",
+	"sid": 660974759131020,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1922,
+						"height": 878,
+						"originX": 0.5,
+						"originY": 0.6161731207289294,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 1940971,
+						"collisionPoly": {
+							"points": [
+								0.0005202913631633715,
+								0.0011389521640091116,
+								0.9994797086368367,
+								0.0011389521640091116,
+								0.9994797086368367,
+								1,
+								0.0005202913631633715,
+								1
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 181754589597382,
+				"name": "Default",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

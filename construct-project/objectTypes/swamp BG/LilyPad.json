@@ -1,0 +1,27 @@
+{
+	"name": "LilyPad",
+	"plugin-id": "TiledBg",
+	"sid": 109017727460546,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "solid",
+			"name": "Solid",
+			"sid": 611756133694908
+		}
+	],
+	"effectTypes": [],
+	"image": {
+		"width": 250,
+		"height": 250,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"imageSpriteId": 8758983,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"name": "Kin_Health2",
+	"plugin-id": "Text",
+	"sid": 551582368610742,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "SM_Health",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 908785435188405
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": []
+}

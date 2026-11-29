@@ -1,0 +1,62 @@
+{
+	"name": "Kin_Item2",
+	"plugin-id": "Sprite",
+	"sid": 791471800174042,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 512,
+						"height": 512,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 5245692,
+						"collisionPoly": {
+							"points": [
+								0.517578125,
+								0.0546875,
+								0.599609375,
+								0.09375,
+								0.7890625,
+								0.623046875,
+								0.7890625,
+								0.6875,
+								0.65234375,
+								0.904296875,
+								0.48046875,
+								0.9453125,
+								0.283203125,
+								0.849609375,
+								0.2109375,
+								0.685546875,
+								0.2109375,
+								0.625,
+								0.4375,
+								0.064453125
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 948773749056318,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

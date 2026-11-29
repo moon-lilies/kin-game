@@ -1,0 +1,64 @@
+{
+	"name": "fbox",
+	"plugin-id": "Sprite",
+	"sid": 937798061853661,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1496,
+						"height": 534,
+						"originX": 0.27740641711229946,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 9247824,
+						"collisionPoly": {
+							"points": [
+								0.24598930481283424,
+								0,
+								0.7586898395721925,
+								0,
+								0.8342245989304813,
+								0,
+								0.9598930481283422,
+								0,
+								0.9371657754010695,
+								1,
+								0.8669786096256684,
+								1,
+								0.6758021390374331,
+								1,
+								0,
+								1,
+								0,
+								0.10112359550561797,
+								0,
+								0,
+								0,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 984359037726033,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,112 @@
+{
+	"name": "cbox",
+	"plugin-id": "Sprite",
+	"sid": 202016666953820,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 2309,
+						"height": 486,
+						"originX": 0.11443014705882353,
+						"originY": 1.7222222222222223,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 4193730,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								0.007795582503248159,
+								0.01646090534979424,
+								0.007795582503248159,
+								0.08847736625514403,
+								0.007795582503248159,
+								1,
+								0.007795582503248159,
+								1,
+								0.007795582503248159,
+								1,
+								0.0073624945864010395,
+								1,
+								0,
+								1,
+								0,
+								1,
+								0,
+								1,
+								0,
+								0.5534979423868313
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 522790111135763,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			},
+			{
+				"frames": [
+					{
+						"width": 2176,
+						"height": 450,
+						"originX": 0.11443014705882353,
+						"originY": 1.7222222222222223,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 307765,
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 953303188762508,
+				"name": "Animation 2",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			},
+			{
+				"frames": [
+					{
+						"width": 2176,
+						"height": 450,
+						"originX": 0.11443014705882353,
+						"originY": 1.7222222222222223,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 6482988,
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 588782888188153,
+				"name": "Animation 3",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,68 @@
+{
+	"name": "Enemy",
+	"plugin-id": "Sprite",
+	"sid": 757108271007203,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "solid",
+			"name": "Solid",
+			"sid": 614283822522591
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1230,
+						"height": 1658,
+						"originX": 0.4902439024390244,
+						"originY": 0.4758745476477684,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 1118920,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								0.7583956275804371,
+								0,
+								1,
+								0.14627363660899695,
+								1,
+								0.6832852752119238,
+								0.8628626252705481,
+								1,
+								0.2827958749386152,
+								1,
+								0,
+								1,
+								0,
+								1,
+								0,
+								0.17865227952476154,
+								0,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 501769750126485,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

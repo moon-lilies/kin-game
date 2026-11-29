@@ -1,0 +1,68 @@
+{
+	"name": "Enemy2",
+	"plugin-id": "Sprite",
+	"sid": 444669311015066,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "solid",
+			"name": "Solid",
+			"sid": 209345828556246
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1752,
+						"height": 894,
+						"originX": 0.4549086757990868,
+						"originY": 0.5374720357941835,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 3506088,
+						"collisionPoly": {
+							"points": [
+								0.9714611872146118,
+								0.27293064876957496,
+								0.9006849315068494,
+								0.8176733780760627,
+								0.7425799086757991,
+								0.9977628635346756,
+								0.3544520547945206,
+								0.9910514541387024,
+								0.025684931506849362,
+								0.860178970917226,
+								0.005707762557077611,
+								0.6241610738255033,
+								0.03767123287671237,
+								0.3087248322147651,
+								0.05136986301369861,
+								0.2516778523489933,
+								0.7191780821917808,
+								0.05257270693512306,
+								0.9434931506849316,
+								0.23713646532438482
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 885556059874817,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

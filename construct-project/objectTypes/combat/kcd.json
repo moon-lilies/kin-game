@@ -1,0 +1,62 @@
+{
+	"name": "kcd",
+	"plugin-id": "Sprite",
+	"sid": 460316723014817,
+	"isGlobal": false,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1410,
+						"height": 439,
+						"originX": 0.23333333333333334,
+						"originY": 1.6856492027334853,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 915452,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								0,
+								0.022779043280182234,
+								0.036170212765957444,
+								0.7585421412300684,
+								0.013475177304964458,
+								1,
+								0,
+								1,
+								0,
+								1,
+								0,
+								1,
+								0,
+								1,
+								0,
+								0.32118451025056954,
+								0,
+								0.11617312072892938
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 397851785469995,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

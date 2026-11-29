@@ -1,0 +1,46 @@
+{
+	"name": "Kin_Armor",
+	"plugin-id": "Sprite",
+	"sid": 634039584376777,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "Kin_Health",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 604747908676280
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 250,
+						"height": 250,
+						"originX": 0,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 7509364,
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 827368224644807,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}
