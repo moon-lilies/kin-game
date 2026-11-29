@@ -6,7 +6,7 @@ A story-driven, turn-based dark fantasy RPG built in Construct 3. You play Kin, 
 
 ![Characters and locations from Kin](kin-art.png)
 
-Built in 2024 for a game development course at Swarthmore College (FMST 035), with Paris Kampel and Gaylin Davey (see [My role](#my-role)).
+Built in 2024 for a game development course at Swarthmore College (FMST 035), with two other students (see [My role](#my-role)).
 
 ## The story
 
@@ -56,11 +56,11 @@ To make a playable web build, choose Menu, then Project, then Export, select the
 
 ## My role
 
-I was the main programmer and main writer. Gaylin Davey created the background art, did sub-programming and sub-writing, and worked on sound design, and Paris Kampel created the character and cutscene art and did sub-programming and sub-writing.
+I was the main programmer and main writer. One of my partners created the background art, did sub-programming and sub-writing, and worked on sound design, while the other created the character and cutscene art and did sub-programming and sub-writing.
 
 ## Credits
 
-Character and cutscene art by Paris Kampel. Background art by Gaylin Davey. Music by *[composer's name]*, a fellow student who generously contributed his work to this project. Sound effects: *[source]*.
+Character and cutscene art by Paris Kampel. Background art by Gaylin Davey. Music by Lane McKoy, a fellow student who generously contributed his work to this project. Sound effects all sourced from public sites.
 
 ## What we'd improve
 
