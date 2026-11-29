@@ -56,7 +56,7 @@ To make a playable web build, choose Menu, then Project, then Export, select the
 
 ## My role
 
-I was the main programmer and main writer. One of my partners created the background art, did sub-programming and sub-writing, and worked on sound design, while the other created the character and cutscene art and did sub-programming and sub-writing.
+I was the main programmer and main writer. Gaylin Davey created the background art, did sub-programming and sub-writing, and worked on sound design, while Paris Kampel created the character and cutscene art and did sub-programming and sub-writing.
 
 ## Credits
 
